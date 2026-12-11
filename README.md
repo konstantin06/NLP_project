@@ -1,4 +1,4 @@
-# Bias and fairness in toxicity classification
+# Bias and Fairness in NLP Classification and Generation
 
 HSE DSBA-26, NLP Project 3  
 Maxim Saiko and Konstantin Dubensky
