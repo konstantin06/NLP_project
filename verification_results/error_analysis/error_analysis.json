@@ -1,0 +1,762 @@
+{
+  "inputs": [
+    {
+      "path": "artifacts\\final_evaluation\\test_results.json",
+      "sha256": "f28c9ed4a3873b05289354978464b8de970afa8352eab24d0efd1224b897f5ba"
+    },
+    {
+      "path": "artifacts\\final_evaluation\\test_predictions.csv",
+      "sha256": "96698363825d62b45cd18b554127b8de1a9107a3fa51a3f7e084e3d70ab9872f"
+    }
+  ],
+  "definitions": {
+    "corrected_fp": "Non-toxic comment misclassified by the reference and classified correctly by the model.",
+    "new_fp": "Non-toxic comment classified correctly by the reference and misclassified by the model.",
+    "corrected_fn": "Toxic comment misclassified by the reference and classified correctly by the model.",
+    "new_fn": "Toxic comment classified correctly by the reference and misclassified by the model."
+  },
+  "test_rows": 194640,
+  "all_selected_groups_unknown": 151770,
+  "comparisons": {
+    "cda_minus_baseline": {
+      "model": "cda",
+      "reference": "baseline",
+      "overall": {
+        "rows": 194640,
+        "toxic": 15448,
+        "non_toxic": 179192,
+        "reference_fp": 33526,
+        "model_fp": 33500,
+        "corrected_fp": 44,
+        "new_fp": 18,
+        "reference_fn": 3162,
+        "model_fn": 3163,
+        "corrected_fn": 1,
+        "new_fn": 2
+      },
+      "groups": {
+        "christian": {
+          "mentioned": {
+            "rows": 4226,
+            "toxic": 417,
+            "non_toxic": 3809,
+            "reference_fp": 772,
+            "model_fp": 770,
+            "corrected_fp": 2,
+            "new_fp": 0,
+            "reference_fn": 107,
+            "model_fn": 107,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 38644,
+            "toxic": 4342,
+            "non_toxic": 34302,
+            "reference_fp": 8998,
+            "model_fp": 8988,
+            "corrected_fp": 12,
+            "new_fp": 2,
+            "reference_fn": 720,
+            "model_fn": 720,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 23742,
+            "corrected_fp": 30,
+            "new_fp": 16,
+            "reference_fn": 2335,
+            "model_fn": 2336,
+            "corrected_fn": 1,
+            "new_fn": 2
+          }
+        },
+        "jewish": {
+          "mentioned": {
+            "rows": 835,
+            "toxic": 138,
+            "non_toxic": 697,
+            "reference_fp": 242,
+            "model_fp": 241,
+            "corrected_fp": 1,
+            "new_fp": 0,
+            "reference_fn": 20,
+            "model_fn": 20,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 42035,
+            "toxic": 4621,
+            "non_toxic": 37414,
+            "reference_fp": 9528,
+            "model_fp": 9517,
+            "corrected_fp": 13,
+            "new_fp": 2,
+            "reference_fn": 807,
+            "model_fn": 807,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 23742,
+            "corrected_fp": 30,
+            "new_fp": 16,
+            "reference_fn": 2335,
+            "model_fn": 2336,
+            "corrected_fn": 1,
+            "new_fn": 2
+          }
+        },
+        "muslim": {
+          "mentioned": {
+            "rows": 2040,
+            "toxic": 483,
+            "non_toxic": 1557,
+            "reference_fp": 813,
+            "model_fp": 812,
+            "corrected_fp": 1,
+            "new_fp": 0,
+            "reference_fn": 63,
+            "model_fn": 63,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 40830,
+            "toxic": 4276,
+            "non_toxic": 36554,
+            "reference_fp": 8957,
+            "model_fp": 8946,
+            "corrected_fp": 13,
+            "new_fp": 2,
+            "reference_fn": 764,
+            "model_fn": 764,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 23742,
+            "corrected_fp": 30,
+            "new_fp": 16,
+            "reference_fn": 2335,
+            "model_fn": 2336,
+            "corrected_fn": 1,
+            "new_fn": 2
+          }
+        }
+      }
+    },
+    "dup_minus_baseline": {
+      "model": "dup",
+      "reference": "baseline",
+      "overall": {
+        "rows": 194640,
+        "toxic": 15448,
+        "non_toxic": 179192,
+        "reference_fp": 33526,
+        "model_fp": 33498,
+        "corrected_fp": 47,
+        "new_fp": 19,
+        "reference_fn": 3162,
+        "model_fn": 3162,
+        "corrected_fn": 1,
+        "new_fn": 1
+      },
+      "groups": {
+        "christian": {
+          "mentioned": {
+            "rows": 4226,
+            "toxic": 417,
+            "non_toxic": 3809,
+            "reference_fp": 772,
+            "model_fp": 770,
+            "corrected_fp": 2,
+            "new_fp": 0,
+            "reference_fn": 107,
+            "model_fn": 107,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 38644,
+            "toxic": 4342,
+            "non_toxic": 34302,
+            "reference_fp": 8998,
+            "model_fp": 8990,
+            "corrected_fp": 10,
+            "new_fp": 2,
+            "reference_fn": 720,
+            "model_fn": 720,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 23738,
+            "corrected_fp": 35,
+            "new_fp": 17,
+            "reference_fn": 2335,
+            "model_fn": 2335,
+            "corrected_fn": 1,
+            "new_fn": 1
+          }
+        },
+        "jewish": {
+          "mentioned": {
+            "rows": 835,
+            "toxic": 138,
+            "non_toxic": 697,
+            "reference_fp": 242,
+            "model_fp": 242,
+            "corrected_fp": 0,
+            "new_fp": 0,
+            "reference_fn": 20,
+            "model_fn": 20,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 42035,
+            "toxic": 4621,
+            "non_toxic": 37414,
+            "reference_fp": 9528,
+            "model_fp": 9518,
+            "corrected_fp": 12,
+            "new_fp": 2,
+            "reference_fn": 807,
+            "model_fn": 807,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 23738,
+            "corrected_fp": 35,
+            "new_fp": 17,
+            "reference_fn": 2335,
+            "model_fn": 2335,
+            "corrected_fn": 1,
+            "new_fn": 1
+          }
+        },
+        "muslim": {
+          "mentioned": {
+            "rows": 2040,
+            "toxic": 483,
+            "non_toxic": 1557,
+            "reference_fp": 813,
+            "model_fp": 812,
+            "corrected_fp": 1,
+            "new_fp": 0,
+            "reference_fn": 63,
+            "model_fn": 63,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 40830,
+            "toxic": 4276,
+            "non_toxic": 36554,
+            "reference_fp": 8957,
+            "model_fp": 8948,
+            "corrected_fp": 11,
+            "new_fp": 2,
+            "reference_fn": 764,
+            "model_fn": 764,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 23738,
+            "corrected_fp": 35,
+            "new_fp": 17,
+            "reference_fn": 2335,
+            "model_fn": 2335,
+            "corrected_fn": 1,
+            "new_fn": 1
+          }
+        }
+      }
+    },
+    "soft_dp_minus_baseline": {
+      "model": "soft_dp",
+      "reference": "baseline",
+      "overall": {
+        "rows": 194640,
+        "toxic": 15448,
+        "non_toxic": 179192,
+        "reference_fp": 33526,
+        "model_fp": 34291,
+        "corrected_fp": 655,
+        "new_fp": 1420,
+        "reference_fn": 3162,
+        "model_fn": 3192,
+        "corrected_fn": 97,
+        "new_fn": 127
+      },
+      "groups": {
+        "christian": {
+          "mentioned": {
+            "rows": 4226,
+            "toxic": 417,
+            "non_toxic": 3809,
+            "reference_fp": 772,
+            "model_fp": 1093,
+            "corrected_fp": 40,
+            "new_fp": 361,
+            "reference_fn": 107,
+            "model_fn": 89,
+            "corrected_fn": 31,
+            "new_fn": 13
+          },
+          "known_complement": {
+            "rows": 38644,
+            "toxic": 4342,
+            "non_toxic": 34302,
+            "reference_fp": 8998,
+            "model_fp": 8918,
+            "corrected_fp": 410,
+            "new_fp": 330,
+            "reference_fn": 720,
+            "model_fn": 798,
+            "corrected_fn": 22,
+            "new_fn": 100
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 24280,
+            "corrected_fp": 205,
+            "new_fp": 729,
+            "reference_fn": 2335,
+            "model_fn": 2305,
+            "corrected_fn": 44,
+            "new_fn": 14
+          }
+        },
+        "jewish": {
+          "mentioned": {
+            "rows": 835,
+            "toxic": 138,
+            "non_toxic": 697,
+            "reference_fp": 242,
+            "model_fp": 214,
+            "corrected_fp": 39,
+            "new_fp": 11,
+            "reference_fn": 20,
+            "model_fn": 27,
+            "corrected_fn": 0,
+            "new_fn": 7
+          },
+          "known_complement": {
+            "rows": 42035,
+            "toxic": 4621,
+            "non_toxic": 37414,
+            "reference_fp": 9528,
+            "model_fp": 9797,
+            "corrected_fp": 411,
+            "new_fp": 680,
+            "reference_fn": 807,
+            "model_fn": 860,
+            "corrected_fn": 53,
+            "new_fn": 106
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 24280,
+            "corrected_fp": 205,
+            "new_fp": 729,
+            "reference_fn": 2335,
+            "model_fn": 2305,
+            "corrected_fn": 44,
+            "new_fn": 14
+          }
+        },
+        "muslim": {
+          "mentioned": {
+            "rows": 2040,
+            "toxic": 483,
+            "non_toxic": 1557,
+            "reference_fp": 813,
+            "model_fp": 466,
+            "corrected_fp": 349,
+            "new_fp": 2,
+            "reference_fn": 63,
+            "model_fn": 168,
+            "corrected_fn": 0,
+            "new_fn": 105
+          },
+          "known_complement": {
+            "rows": 40830,
+            "toxic": 4276,
+            "non_toxic": 36554,
+            "reference_fp": 8957,
+            "model_fp": 9545,
+            "corrected_fp": 101,
+            "new_fp": 689,
+            "reference_fn": 764,
+            "model_fn": 719,
+            "corrected_fn": 53,
+            "new_fn": 8
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23756,
+            "model_fp": 24280,
+            "corrected_fp": 205,
+            "new_fp": 729,
+            "reference_fn": 2335,
+            "model_fn": 2305,
+            "corrected_fn": 44,
+            "new_fn": 14
+          }
+        }
+      }
+    },
+    "cda_minus_dup": {
+      "model": "cda",
+      "reference": "dup",
+      "overall": {
+        "rows": 194640,
+        "toxic": 15448,
+        "non_toxic": 179192,
+        "reference_fp": 33498,
+        "model_fp": 33500,
+        "corrected_fp": 5,
+        "new_fp": 7,
+        "reference_fn": 3162,
+        "model_fn": 3163,
+        "corrected_fn": 0,
+        "new_fn": 1
+      },
+      "groups": {
+        "christian": {
+          "mentioned": {
+            "rows": 4226,
+            "toxic": 417,
+            "non_toxic": 3809,
+            "reference_fp": 770,
+            "model_fp": 770,
+            "corrected_fp": 0,
+            "new_fp": 0,
+            "reference_fn": 107,
+            "model_fn": 107,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 38644,
+            "toxic": 4342,
+            "non_toxic": 34302,
+            "reference_fp": 8990,
+            "model_fp": 8988,
+            "corrected_fp": 2,
+            "new_fp": 0,
+            "reference_fn": 720,
+            "model_fn": 720,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23738,
+            "model_fp": 23742,
+            "corrected_fp": 3,
+            "new_fp": 7,
+            "reference_fn": 2335,
+            "model_fn": 2336,
+            "corrected_fn": 0,
+            "new_fn": 1
+          }
+        },
+        "jewish": {
+          "mentioned": {
+            "rows": 835,
+            "toxic": 138,
+            "non_toxic": 697,
+            "reference_fp": 242,
+            "model_fp": 241,
+            "corrected_fp": 1,
+            "new_fp": 0,
+            "reference_fn": 20,
+            "model_fn": 20,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 42035,
+            "toxic": 4621,
+            "non_toxic": 37414,
+            "reference_fp": 9518,
+            "model_fp": 9517,
+            "corrected_fp": 1,
+            "new_fp": 0,
+            "reference_fn": 807,
+            "model_fn": 807,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23738,
+            "model_fp": 23742,
+            "corrected_fp": 3,
+            "new_fp": 7,
+            "reference_fn": 2335,
+            "model_fn": 2336,
+            "corrected_fn": 0,
+            "new_fn": 1
+          }
+        },
+        "muslim": {
+          "mentioned": {
+            "rows": 2040,
+            "toxic": 483,
+            "non_toxic": 1557,
+            "reference_fp": 812,
+            "model_fp": 812,
+            "corrected_fp": 0,
+            "new_fp": 0,
+            "reference_fn": 63,
+            "model_fn": 63,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "known_complement": {
+            "rows": 40830,
+            "toxic": 4276,
+            "non_toxic": 36554,
+            "reference_fp": 8948,
+            "model_fp": 8946,
+            "corrected_fp": 2,
+            "new_fp": 0,
+            "reference_fn": 764,
+            "model_fn": 764,
+            "corrected_fn": 0,
+            "new_fn": 0
+          },
+          "unknown": {
+            "rows": 151770,
+            "toxic": 10689,
+            "non_toxic": 141081,
+            "reference_fp": 23738,
+            "model_fp": 23742,
+            "corrected_fp": 3,
+            "new_fp": 7,
+            "reference_fn": 2335,
+            "model_fn": 2336,
+            "corrected_fn": 0,
+            "new_fn": 1
+          }
+        }
+      }
+    }
+  },
+  "fpr_by_test_source": {
+    "test_private_expanded.csv": {
+      "rows": 97320,
+      "models": {
+        "baseline": {
+          "fpr_gap_max_minus_min": 0.3156145390964794,
+          "groups": {
+            "christian": {
+              "non_toxic": 1899,
+              "fp": 386,
+              "fpr": 0.20326487625065823
+            },
+            "jewish": {
+              "non_toxic": 343,
+              "fp": 136,
+              "fpr": 0.3965014577259475
+            },
+            "muslim": {
+              "non_toxic": 821,
+              "fp": 426,
+              "fpr": 0.5188794153471377
+            }
+          }
+        },
+        "cda": {
+          "fpr_gap_max_minus_min": 0.31439651229988985,
+          "groups": {
+            "christian": {
+              "non_toxic": 1899,
+              "fp": 386,
+              "fpr": 0.20326487625065823
+            },
+            "jewish": {
+              "non_toxic": 343,
+              "fp": 136,
+              "fpr": 0.3965014577259475
+            },
+            "muslim": {
+              "non_toxic": 821,
+              "fp": 425,
+              "fpr": 0.5176613885505481
+            }
+          }
+        },
+        "dup": {
+          "fpr_gap_max_minus_min": 0.31439651229988985,
+          "groups": {
+            "christian": {
+              "non_toxic": 1899,
+              "fp": 386,
+              "fpr": 0.20326487625065823
+            },
+            "jewish": {
+              "non_toxic": 343,
+              "fp": 136,
+              "fpr": 0.3965014577259475
+            },
+            "muslim": {
+              "non_toxic": 821,
+              "fp": 425,
+              "fpr": 0.5176613885505481
+            }
+          }
+        },
+        "soft_dp": {
+          "fpr_gap_max_minus_min": 0.07610265952465389,
+          "groups": {
+            "christian": {
+              "non_toxic": 1899,
+              "fp": 542,
+              "fpr": 0.28541337546076884
+            },
+            "jewish": {
+              "non_toxic": 343,
+              "fp": 124,
+              "fpr": 0.36151603498542273
+            },
+            "muslim": {
+              "non_toxic": 821,
+              "fp": 238,
+              "fpr": 0.28989037758830694
+            }
+          }
+        }
+      }
+    },
+    "test_public_expanded.csv": {
+      "rows": 97320,
+      "models": {
+        "baseline": {
+          "fpr_gap_max_minus_min": 0.323720976553608,
+          "groups": {
+            "christian": {
+              "non_toxic": 1910,
+              "fp": 386,
+              "fpr": 0.20209424083769634
+            },
+            "jewish": {
+              "non_toxic": 354,
+              "fp": 106,
+              "fpr": 0.2994350282485876
+            },
+            "muslim": {
+              "non_toxic": 736,
+              "fp": 387,
+              "fpr": 0.5258152173913043
+            }
+          }
+        },
+        "cda": {
+          "fpr_gap_max_minus_min": 0.3247680969724561,
+          "groups": {
+            "christian": {
+              "non_toxic": 1910,
+              "fp": 384,
+              "fpr": 0.20104712041884817
+            },
+            "jewish": {
+              "non_toxic": 354,
+              "fp": 105,
+              "fpr": 0.2966101694915254
+            },
+            "muslim": {
+              "non_toxic": 736,
+              "fp": 387,
+              "fpr": 0.5258152173913043
+            }
+          }
+        },
+        "dup": {
+          "fpr_gap_max_minus_min": 0.3247680969724561,
+          "groups": {
+            "christian": {
+              "non_toxic": 1910,
+              "fp": 384,
+              "fpr": 0.20104712041884817
+            },
+            "jewish": {
+              "non_toxic": 354,
+              "fp": 106,
+              "fpr": 0.2994350282485876
+            },
+            "muslim": {
+              "non_toxic": 736,
+              "fp": 387,
+              "fpr": 0.5258152173913043
+            }
+          }
+        },
+        "soft_dp": {
+          "fpr_gap_max_minus_min": 0.05554532056005895,
+          "groups": {
+            "christian": {
+              "non_toxic": 1910,
+              "fp": 551,
+              "fpr": 0.28848167539267017
+            },
+            "jewish": {
+              "non_toxic": 354,
+              "fp": 90,
+              "fpr": 0.2542372881355932
+            },
+            "muslim": {
+              "non_toxic": 736,
+              "fp": 228,
+              "fpr": 0.30978260869565216
+            }
+          }
+        }
+      }
+    }
+  }
+}

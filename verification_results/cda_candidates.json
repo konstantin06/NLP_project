@@ -1,0 +1,3282 @@
+{
+  "train_sha256": "cbde02cfe5ff637a7f17b08e88866f4ec09bcc0832bc9f53d40b20ab35c7280a",
+  "settings": {
+    "review_candidates_per_group_and_label": 32,
+    "maximum_words": 45,
+    "review_seed": 42
+  },
+  "eligible_by_source_and_label": {
+    "christian:0": 1292,
+    "christian:1": 277,
+    "jewish:0": 490,
+    "jewish:1": 134,
+    "muslim:0": 1704,
+    "muslim:1": 768
+  },
+  "candidates": [
+    {
+      "id": "5023389",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I agree, and it also not uncommon for these Christian fundamentalist to have criminal histories too...Makes you wonder...#MAGA",
+      "variants": {
+        "jewish": "I agree, and it also not uncommon for these Jew fundamentalist to have criminal histories too...Makes you wonder...#MAGA",
+        "muslim": "I agree, and it also not uncommon for these Muslim fundamentalist to have criminal histories too...Makes you wonder...#MAGA"
+      }
+    },
+    {
+      "id": "6205210",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "The face of evil, another super fakey 'christian' doing their best to cause harm here on earth ... \n\nHer brother started Blackwater, nuf said.",
+      "variants": {
+        "jewish": "The face of evil, another super fakey 'jew' doing their best to cause harm here on earth ... \n\nHer brother started Blackwater, nuf said.",
+        "muslim": "The face of evil, another super fakey 'muslim' doing their best to cause harm here on earth ... \n\nHer brother started Blackwater, nuf said."
+      }
+    },
+    {
+      "id": "5252886",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 0.7,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Or, if you'r not in the mood for Putin praise videos, you could always kick back with this novel about how a resurgent Christian Russia will overcome the decadent West! Don't cheat and skip to the Epilogue!\n\nhttp://www.russiansunrise.com/default.aspx",
+      "variants": {
+        "jewish": "Or, if you'r not in the mood for Putin praise videos, you could always kick back with this novel about how a resurgent Jew Russia will overcome the decadent West! Don't cheat and skip to the Epilogue!\n\nhttp://www.russiansunrise.com/default.aspx",
+        "muslim": "Or, if you'r not in the mood for Putin praise videos, you could always kick back with this novel about how a resurgent Muslim Russia will overcome the decadent West! Don't cheat and skip to the Epilogue!\n\nhttp://www.russiansunrise.com/default.aspx"
+      }
+    },
+    {
+      "id": "6236452",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I think a lot of so called Christians missed those verses.  They are more into the prosperity gospel.",
+      "variants": {
+        "jewish": "I think a lot of so called Jews missed those verses.  They are more into the prosperity gospel.",
+        "muslim": "I think a lot of so called Muslims missed those verses.  They are more into the prosperity gospel."
+      }
+    },
+    {
+      "id": "5468087",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "No, Pence is pandering to the uptight Christians.",
+      "variants": {
+        "jewish": "No, Pence is pandering to the uptight Jews.",
+        "muslim": "No, Pence is pandering to the uptight Muslims."
+      }
+    },
+    {
+      "id": "6147372",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "So are you saying that Paul is simply a Christian version of primitive (presumably pagan) religion?",
+      "variants": {
+        "jewish": "So are you saying that Paul is simply a Jew version of primitive (presumably pagan) religion?",
+        "muslim": "So are you saying that Paul is simply a Muslim version of primitive (presumably pagan) religion?"
+      }
+    },
+    {
+      "id": "6101967",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "So in your opinion, LGBT people can and should be discriminated against? That does not sound very Christian. Or very American. Or very human.",
+      "variants": {
+        "jewish": "So in your opinion, LGBT people can and should be discriminated against? That does not sound very Jew. Or very American. Or very human.",
+        "muslim": "So in your opinion, LGBT people can and should be discriminated against? That does not sound very Muslim. Or very American. Or very human."
+      }
+    },
+    {
+      "id": "5313271",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "\"IS claims responsibility for attack on Christians\"\n\nMore blood on Obama's hands.",
+      "variants": {
+        "jewish": "\"IS claims responsibility for attack on Jews\"\n\nMore blood on Obama's hands.",
+        "muslim": "\"IS claims responsibility for attack on Muslims\"\n\nMore blood on Obama's hands."
+      }
+    },
+    {
+      "id": "6331136",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Indeed.\n\nIn his July 2016 acceptance speech at the Republican National Convention, Mike Pence famously declared \"I'm a Christian, a conservative, and a Republican, in that order.\"\n\nDoes anyone see anything missing in that list?  And we can be sure Pence isn't alone.",
+      "variants": {
+        "jewish": "Indeed.\n\nIn his July 2016 acceptance speech at the Republican National Convention, Mike Pence famously declared \"I'm a Jew, a conservative, and a Republican, in that order.\"\n\nDoes anyone see anything missing in that list?  And we can be sure Pence isn't alone.",
+        "muslim": "Indeed.\n\nIn his July 2016 acceptance speech at the Republican National Convention, Mike Pence famously declared \"I'm a Muslim, a conservative, and a Republican, in that order.\"\n\nDoes anyone see anything missing in that list?  And we can be sure Pence isn't alone."
+      }
+    },
+    {
+      "id": "5467107",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "There are a lot of self identified Christians who do not want a theocrat running the country.",
+      "variants": {
+        "jewish": "There are a lot of self identified Jews who do not want a theocrat running the country.",
+        "muslim": "There are a lot of self identified Muslims who do not want a theocrat running the country."
+      }
+    },
+    {
+      "id": "5934053",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "The students at TWU will do exactly what students at all other universities do, plus they'll lie about it to their parents and instructors.\n\nAnyone who's attended a higher level Christian educational institution knows that of which I speak. ;-)",
+      "variants": {
+        "jewish": "The students at TWU will do exactly what students at all other universities do, plus they'll lie about it to their parents and instructors.\n\nAnyone who's attended a higher level Jew educational institution knows that of which I speak. ;-)",
+        "muslim": "The students at TWU will do exactly what students at all other universities do, plus they'll lie about it to their parents and instructors.\n\nAnyone who's attended a higher level Muslim educational institution knows that of which I speak. ;-)"
+      }
+    },
+    {
+      "id": "6127301",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Additionally, I am Christian.... The name implies that I strive to resort to higher authority in all things. Addicts do it why can't I? “Amen, I say to you, tax collectors and prostitutes are entering the kingdom of God before you.” (Matt 21:31)",
+      "variants": {
+        "jewish": "Additionally, I am Jew.... The name implies that I strive to resort to higher authority in all things. Addicts do it why can't I? “Amen, I say to you, tax collectors and prostitutes are entering the kingdom of God before you.” (Matt 21:31)",
+        "muslim": "Additionally, I am Muslim.... The name implies that I strive to resort to higher authority in all things. Addicts do it why can't I? “Amen, I say to you, tax collectors and prostitutes are entering the kingdom of God before you.” (Matt 21:31)"
+      }
+    },
+    {
+      "id": "5600681",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "\"It is NOT, in any sense, a Christian nation. And I thank God for that.\"\n\nNice ;-)",
+      "variants": {
+        "jewish": "\"It is NOT, in any sense, a Jew nation. And I thank God for that.\"\n\nNice ;-)",
+        "muslim": "\"It is NOT, in any sense, a Muslim nation. And I thank God for that.\"\n\nNice ;-)"
+      }
+    },
+    {
+      "id": "5045072",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Tell me something - why is Sunday the weekend in a school? Is that for completely secular reasons, or does it have to do with the Christian day of rest?",
+      "variants": {
+        "jewish": "Tell me something - why is Sunday the weekend in a school? Is that for completely secular reasons, or does it have to do with the Jew day of rest?",
+        "muslim": "Tell me something - why is Sunday the weekend in a school? Is that for completely secular reasons, or does it have to do with the Muslim day of rest?"
+      }
+    },
+    {
+      "id": "6031786",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.8333333333333333,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "If the they stand.....fine.\nIf they \"bend the knee\"....\"kneel\".....and \"bow their heads\"....and say a silent prayer in reverence to God.....as some of the NFL players surely did....a \"Christian\" university should be fine with that also.",
+      "variants": {
+        "jewish": "If the they stand.....fine.\nIf they \"bend the knee\"....\"kneel\".....and \"bow their heads\"....and say a silent prayer in reverence to God.....as some of the NFL players surely did....a \"Jew\" university should be fine with that also.",
+        "muslim": "If the they stand.....fine.\nIf they \"bend the knee\"....\"kneel\".....and \"bow their heads\"....and say a silent prayer in reverence to God.....as some of the NFL players surely did....a \"Muslim\" university should be fine with that also."
+      }
+    },
+    {
+      "id": "5353382",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "It is also welfare for large military contractors who make bombs and killing machines.  Instead of making thins that would actually improve society, they make things to kill people.  So very Christian.  Eisenhower was right when he warned against the military industrial complex.",
+      "variants": {
+        "jewish": "It is also welfare for large military contractors who make bombs and killing machines.  Instead of making thins that would actually improve society, they make things to kill people.  So very Jew.  Eisenhower was right when he warned against the military industrial complex.",
+        "muslim": "It is also welfare for large military contractors who make bombs and killing machines.  Instead of making thins that would actually improve society, they make things to kill people.  So very Muslim.  Eisenhower was right when he warned against the military industrial complex."
+      }
+    },
+    {
+      "id": "5659632",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "For 'Conservative Christians' it's never been about faith.  It's about power.",
+      "variants": {
+        "jewish": "For 'Conservative Jews' it's never been about faith.  It's about power.",
+        "muslim": "For 'Conservative Muslims' it's never been about faith.  It's about power."
+      }
+    },
+    {
+      "id": "5451747",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Actually Brevik described himself as Christian.",
+      "variants": {
+        "jewish": "Actually Brevik described himself as Jew.",
+        "muslim": "Actually Brevik described himself as Muslim."
+      }
+    },
+    {
+      "id": "5918363",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "When will Trudeau speak out against the persecution of Christians in the world? It will be snowing in Hades before that happens.",
+      "variants": {
+        "jewish": "When will Trudeau speak out against the persecution of Jews in the world? It will be snowing in Hades before that happens.",
+        "muslim": "When will Trudeau speak out against the persecution of Muslims in the world? It will be snowing in Hades before that happens."
+      }
+    },
+    {
+      "id": "5686226",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.1,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I'm anti abortion but then I don't care once the spawn has popped out into society.\n\n~Your local \"Christian\" conservative",
+      "variants": {
+        "jewish": "I'm anti abortion but then I don't care once the spawn has popped out into society.\n\n~Your local \"Jew\" conservative",
+        "muslim": "I'm anti abortion but then I don't care once the spawn has popped out into society.\n\n~Your local \"Muslim\" conservative"
+      }
+    },
+    {
+      "id": "5126564",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "So it's ok to celebrate a feast that commemmorates an event that didn't happen, but it's not ok for Christians to do the same? That makes sense....",
+      "variants": {
+        "jewish": "So it's ok to celebrate a feast that commemmorates an event that didn't happen, but it's not ok for Jews to do the same? That makes sense....",
+        "muslim": "So it's ok to celebrate a feast that commemmorates an event that didn't happen, but it's not ok for Muslims to do the same? That makes sense...."
+      }
+    },
+    {
+      "id": "922775",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "easy target, christian and open society.",
+      "variants": {
+        "jewish": "easy target, jew and open society.",
+        "muslim": "easy target, muslim and open society."
+      }
+    },
+    {
+      "id": "6071909",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "We don’t know what the motivation was. We can only speculate.\nThe result however was pure unadulterated TERROR\n\nOr as Mr Trump is fond of saying “Radical Christian Terrorism”",
+      "variants": {
+        "jewish": "We don’t know what the motivation was. We can only speculate.\nThe result however was pure unadulterated TERROR\n\nOr as Mr Trump is fond of saying “Radical Jew Terrorism”",
+        "muslim": "We don’t know what the motivation was. We can only speculate.\nThe result however was pure unadulterated TERROR\n\nOr as Mr Trump is fond of saying “Radical Muslim Terrorism”"
+      }
+    },
+    {
+      "id": "5731426",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "'Diversity' nowadays means you are racist towards white people, sexist towards men and xenophobic of Christians.",
+      "variants": {
+        "jewish": "'Diversity' nowadays means you are racist towards white people, sexist towards men and xenophobic of Jews.",
+        "muslim": "'Diversity' nowadays means you are racist towards white people, sexist towards men and xenophobic of Muslims."
+      }
+    },
+    {
+      "id": "444321",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4411764705882353,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Yes, it meant western Europeans that are Christian! Stop the lame propaganda!",
+      "variants": {
+        "jewish": "Yes, it meant western Europeans that are Jew! Stop the lame propaganda!",
+        "muslim": "Yes, it meant western Europeans that are Muslim! Stop the lame propaganda!"
+      }
+    },
+    {
+      "id": "565952",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Newt - Good Christians don't wager bets.\n\nAnother \"educator\" exposes his cognitive dissonance.  The reigning world champion is garycrum.\n\nBTW, the \"8th century Hebrew prophets\" were 8th century B.C.",
+      "variants": {
+        "jewish": "Newt - Good Jews don't wager bets.\n\nAnother \"educator\" exposes his cognitive dissonance.  The reigning world champion is garycrum.\n\nBTW, the \"8th century Hebrew prophets\" were 8th century B.C.",
+        "muslim": "Newt - Good Muslims don't wager bets.\n\nAnother \"educator\" exposes his cognitive dissonance.  The reigning world champion is garycrum.\n\nBTW, the \"8th century Hebrew prophets\" were 8th century B.C."
+      }
+    },
+    {
+      "id": "5136056",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Any Christian religions requiring their adherents to pray - off by themselves - during school hours would absolutely be entitled to the same kind of reasonable accommodation.  Are there any?",
+      "variants": {
+        "jewish": "Any Jew religions requiring their adherents to pray - off by themselves - during school hours would absolutely be entitled to the same kind of reasonable accommodation.  Are there any?",
+        "muslim": "Any Muslim religions requiring their adherents to pray - off by themselves - during school hours would absolutely be entitled to the same kind of reasonable accommodation.  Are there any?"
+      }
+    },
+    {
+      "id": "805666",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Have Friday off, classes on Sunday instead and have the Christians change their services. \n\nIs that any different than your response kaganovitch?",
+      "variants": {
+        "jewish": "Have Friday off, classes on Sunday instead and have the Jews change their services. \n\nIs that any different than your response kaganovitch?",
+        "muslim": "Have Friday off, classes on Sunday instead and have the Muslims change their services. \n\nIs that any different than your response kaganovitch?"
+      }
+    },
+    {
+      "id": "6143912",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "And who, in the post Christian era, \"polices\" government?",
+      "variants": {
+        "jewish": "And who, in the post Jew era, \"polices\" government?",
+        "muslim": "And who, in the post Muslim era, \"polices\" government?"
+      }
+    },
+    {
+      "id": "6206853",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "...and no human, certainly no Christian, has a free pass to judge anyone's heart, intentions or \"sin.\"",
+      "variants": {
+        "jewish": "...and no human, certainly no Jew, has a free pass to judge anyone's heart, intentions or \"sin.\"",
+        "muslim": "...and no human, certainly no Muslim, has a free pass to judge anyone's heart, intentions or \"sin.\""
+      }
+    },
+    {
+      "id": "5657379",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Now that is laughable......If you heard nothing it is because you weren't trying to hear. I can't believe you would even imply something like this. Are you trying to imply this guy is a Christian ? A mass murderer ?",
+      "variants": {
+        "jewish": "Now that is laughable......If you heard nothing it is because you weren't trying to hear. I can't believe you would even imply something like this. Are you trying to imply this guy is a Jew ? A mass murderer ?",
+        "muslim": "Now that is laughable......If you heard nothing it is because you weren't trying to hear. I can't believe you would even imply something like this. Are you trying to imply this guy is a Muslim ? A mass murderer ?"
+      }
+    },
+    {
+      "id": "5622696",
+      "source_group": "christian",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "You are no longer a Christian, I glean.",
+      "variants": {
+        "jewish": "You are no longer a Jew, I glean.",
+        "muslim": "You are no longer a Muslim, I glean."
+      }
+    },
+    {
+      "id": "358471",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.825,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Why? it not christians throwing gays off roofs, using the death penalty for homosexuality, or shooting up gay clubs.",
+      "variants": {
+        "jewish": "Why? it not jews throwing gays off roofs, using the death penalty for homosexuality, or shooting up gay clubs.",
+        "muslim": "Why? it not muslims throwing gays off roofs, using the death penalty for homosexuality, or shooting up gay clubs."
+      }
+    },
+    {
+      "id": "751983",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.828125,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "cmb:  If this is your attitude I don't think you have to worry about anyone thinking you are a Christian, a moron is more likely.",
+      "variants": {
+        "jewish": "cmb:  If this is your attitude I don't think you have to worry about anyone thinking you are a Jew, a moron is more likely.",
+        "muslim": "cmb:  If this is your attitude I don't think you have to worry about anyone thinking you are a Muslim, a moron is more likely."
+      }
+    },
+    {
+      "id": "716499",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.9435279187817259,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Too many people who claim to be Christians have rejected their own Savior's message, \"Be not afraid.\"  Instead they use their religion as a weapon and an excuse to spread fear and hate.",
+      "variants": {
+        "jewish": "Too many people who claim to be Jews have rejected their own Savior's message, \"Be not afraid.\"  Instead they use their religion as a weapon and an excuse to spread fear and hate.",
+        "muslim": "Too many people who claim to be Muslims have rejected their own Savior's message, \"Be not afraid.\"  Instead they use their religion as a weapon and an excuse to spread fear and hate."
+      }
+    },
+    {
+      "id": "877039",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.8,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Check the FBI and CIA sites for information on the religious affiliations of terrorist groups. There are definitely Christian-affiliated (self-identified as Christians) terrorists.",
+      "variants": {
+        "jewish": "Check the FBI and CIA sites for information on the religious affiliations of terrorist groups. There are definitely Christian-affiliated (self-identified as Jews) terrorists.",
+        "muslim": "Check the FBI and CIA sites for information on the religious affiliations of terrorist groups. There are definitely Christian-affiliated (self-identified as Muslims) terrorists."
+      }
+    },
+    {
+      "id": "5413896",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Petrows ..................the shooter was just as white and just as christian as Trump.\n..............Was the gun Russian ?",
+      "variants": {
+        "jewish": "Petrows ..................the shooter was just as white and just as jew as Trump.\n..............Was the gun Russian ?",
+        "muslim": "Petrows ..................the shooter was just as white and just as muslim as Trump.\n..............Was the gun Russian ?"
+      }
+    },
+    {
+      "id": "5538735",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I love the ultra-christian right winger standing in a gas chamber warning us about ultra right wing christians from Europe some 70 odd years ago in order to advance his re-election efforts.  Hypocrtie.  Coward.",
+      "variants": {
+        "jewish": "I love the ultra-christian right winger standing in a gas chamber warning us about ultra right wing jews from Europe some 70 odd years ago in order to advance his re-election efforts.  Hypocrtie.  Coward.",
+        "muslim": "I love the ultra-christian right winger standing in a gas chamber warning us about ultra right wing muslims from Europe some 70 odd years ago in order to advance his re-election efforts.  Hypocrtie.  Coward."
+      }
+    },
+    {
+      "id": "5965343",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6428571428571429,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Pathetic.  these people would deny Pope Francis a chance to speak on Christian values.  Have they even read the Gospels?",
+      "variants": {
+        "jewish": "Pathetic.  these people would deny Pope Francis a chance to speak on Jew values.  Have they even read the Gospels?",
+        "muslim": "Pathetic.  these people would deny Pope Francis a chance to speak on Muslim values.  Have they even read the Gospels?"
+      }
+    },
+    {
+      "id": "1021475",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "No Jerry Burle, you cannot be a Christian if you practice murdering the unborn, just like the Canaanites who sacrificed  their children to Molech/Baal.\nStop deluding yourself Jerry Burle.",
+      "variants": {
+        "jewish": "No Jerry Burle, you cannot be a Jew if you practice murdering the unborn, just like the Canaanites who sacrificed  their children to Molech/Baal.\nStop deluding yourself Jerry Burle.",
+        "muslim": "No Jerry Burle, you cannot be a Muslim if you practice murdering the unborn, just like the Canaanites who sacrificed  their children to Molech/Baal.\nStop deluding yourself Jerry Burle."
+      }
+    },
+    {
+      "id": "6194856",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.8,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I really hope the baker wins this case. My religion teaches the hatred of black people, and as a negro-hating Christian I deserve the special right to refuse them service at my restaurant.",
+      "variants": {
+        "jewish": "I really hope the baker wins this case. My religion teaches the hatred of black people, and as a negro-hating Jew I deserve the special right to refuse them service at my restaurant.",
+        "muslim": "I really hope the baker wins this case. My religion teaches the hatred of black people, and as a negro-hating Muslim I deserve the special right to refuse them service at my restaurant."
+      }
+    },
+    {
+      "id": "439419",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.8333333333333333,
+        "jewish": 0.3333333333333333,
+        "muslim": 0.0
+      },
+      "original": "...but they're not in the Constitution. And which of those Judeo-Christian principles do you suppose compelled those good Christians to slaughter and persecute all those Native Anericans while expanding the empire?",
+      "variants": {
+        "jewish": "...but they're not in the Constitution. And which of those Judeo-Christian principles do you suppose compelled those good Jews to slaughter and persecute all those Native Anericans while expanding the empire?",
+        "muslim": "...but they're not in the Constitution. And which of those Judeo-Christian principles do you suppose compelled those good Muslims to slaughter and persecute all those Native Anericans while expanding the empire?"
+      }
+    },
+    {
+      "id": "450733",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Kaaihue is an extremist who judges and hates and cannot possibly claim to be a true Christian.",
+      "variants": {
+        "jewish": "Kaaihue is an extremist who judges and hates and cannot possibly claim to be a true Jew.",
+        "muslim": "Kaaihue is an extremist who judges and hates and cannot possibly claim to be a true Muslim."
+      }
+    },
+    {
+      "id": "5483411",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Hirono the rich Buddhists is rich like the rich white Christians who are multi-millionaires in Congress.  They have everything  and there motto is \"just a little bit more.\"  The only thing they have are evil powers and they secretly want to be exactly like God.",
+      "variants": {
+        "jewish": "Hirono the rich Buddhists is rich like the rich white Jews who are multi-millionaires in Congress.  They have everything  and there motto is \"just a little bit more.\"  The only thing they have are evil powers and they secretly want to be exactly like God.",
+        "muslim": "Hirono the rich Buddhists is rich like the rich white Muslims who are multi-millionaires in Congress.  They have everything  and there motto is \"just a little bit more.\"  The only thing they have are evil powers and they secretly want to be exactly like God."
+      }
+    },
+    {
+      "id": "5535180",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.578125,
+      "identity_scores": {
+        "christian": 0.5,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Adam Lanza... Dylann Roof... Jeremy Christian...\n.\nTo pretend that one race isn't contributing to the problem is just plain ridiculous.",
+      "variants": {
+        "jewish": "Adam Lanza... Dylann Roof... Jeremy Jew...\n.\nTo pretend that one race isn't contributing to the problem is just plain ridiculous.",
+        "muslim": "Adam Lanza... Dylann Roof... Jeremy Muslim...\n.\nTo pretend that one race isn't contributing to the problem is just plain ridiculous."
+      }
+    },
+    {
+      "id": "625275",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.8333333333333333,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "The fact is that the Trump regime is white supremacist Christian Republican extremists who hate everything our country stands for.",
+      "variants": {
+        "jewish": "The fact is that the Trump regime is white supremacist Jew Republican extremists who hate everything our country stands for.",
+        "muslim": "The fact is that the Trump regime is white supremacist Muslim Republican extremists who hate everything our country stands for."
+      }
+    },
+    {
+      "id": "5993309",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 0.8333333333333333,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Just don't include us Buddhists with that Christian end-of-world nonsense.  We won't bother you with our beliefs, don't drag us into yours.",
+      "variants": {
+        "jewish": "Just don't include us Buddhists with that Jew end-of-world nonsense.  We won't bother you with our beliefs, don't drag us into yours.",
+        "muslim": "Just don't include us Buddhists with that Muslim end-of-world nonsense.  We won't bother you with our beliefs, don't drag us into yours."
+      }
+    },
+    {
+      "id": "719342",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8823529411764706,
+      "identity_scores": {
+        "christian": 0.7,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "The Winter Solstice is the reason for the season. Christians had to have something to bring the Pagans around to their way of thinking, so they changed the birthday to the winter solstice. This guy is a complete idiot.",
+      "variants": {
+        "jewish": "The Winter Solstice is the reason for the season. Jews had to have something to bring the Pagans around to their way of thinking, so they changed the birthday to the winter solstice. This guy is a complete idiot.",
+        "muslim": "The Winter Solstice is the reason for the season. Muslims had to have something to bring the Pagans around to their way of thinking, so they changed the birthday to the winter solstice. This guy is a complete idiot."
+      }
+    },
+    {
+      "id": "5843541",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8125,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "... what a dirtbag waste of human skin USA Republican 'christians' elected ...",
+      "variants": {
+        "jewish": "... what a dirtbag waste of human skin USA Republican 'jews' elected ...",
+        "muslim": "... what a dirtbag waste of human skin USA Republican 'muslims' elected ..."
+      }
+    },
+    {
+      "id": "6164512",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Shes nuts... but no more so than Christians who think \"god\" speaks to them. Sounds like a perfect Republican candidate to me.",
+      "variants": {
+        "jewish": "Shes nuts... but no more so than Jews who think \"god\" speaks to them. Sounds like a perfect Republican candidate to me.",
+        "muslim": "Shes nuts... but no more so than Muslims who think \"god\" speaks to them. Sounds like a perfect Republican candidate to me."
+      }
+    },
+    {
+      "id": "394203",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Wow, this article is demeaning, insulting, and in incredibly bad taste. Won't be reading WW again until you write a similar \"funny\" article about a Christian event.",
+      "variants": {
+        "jewish": "Wow, this article is demeaning, insulting, and in incredibly bad taste. Won't be reading WW again until you write a similar \"funny\" article about a Jew event.",
+        "muslim": "Wow, this article is demeaning, insulting, and in incredibly bad taste. Won't be reading WW again until you write a similar \"funny\" article about a Muslim event."
+      }
+    },
+    {
+      "id": "5032238",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5625,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Tens of drunks, packers and christians - no thanks!",
+      "variants": {
+        "jewish": "Tens of drunks, packers and jews - no thanks!",
+        "muslim": "Tens of drunks, packers and muslims - no thanks!"
+      }
+    },
+    {
+      "id": "443551",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.9,
+      "identity_scores": {
+        "christian": 0.8333333333333333,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "WE NEED TO PERSECUTE THESE CHRISTIANS,PLEASE JOIN US",
+      "variants": {
+        "jewish": "WE NEED TO PERSECUTE THESE JEWS,PLEASE JOIN US",
+        "muslim": "WE NEED TO PERSECUTE THESE MUSLIMS,PLEASE JOIN US"
+      }
+    },
+    {
+      "id": "6173472",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "People aren't lining up to see a devout Christian who will be defined as an apologist for someone that is a liar, a dishonest businessman, and abusive to women? \nShocker.",
+      "variants": {
+        "jewish": "People aren't lining up to see a devout Jew who will be defined as an apologist for someone that is a liar, a dishonest businessman, and abusive to women? \nShocker.",
+        "muslim": "People aren't lining up to see a devout Muslim who will be defined as an apologist for someone that is a liar, a dishonest businessman, and abusive to women? \nShocker."
+      }
+    },
+    {
+      "id": "5024860",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.7375,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Oh yeah, you gotta watch out for those cut throat Christian suicide bombers.",
+      "variants": {
+        "jewish": "Oh yeah, you gotta watch out for those cut throat Jew suicide bombers.",
+        "muslim": "Oh yeah, you gotta watch out for those cut throat Muslim suicide bombers."
+      }
+    },
+    {
+      "id": "1020919",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Get a life, people like you with no proof at all just parroting stupid stuff make me sick. Get the facts and post all the proven Radical Christian attacks and horror stories going on in the Country. That's right ... NONE.",
+      "variants": {
+        "jewish": "Get a life, people like you with no proof at all just parroting stupid stuff make me sick. Get the facts and post all the proven Radical Jew attacks and horror stories going on in the Country. That's right ... NONE.",
+        "muslim": "Get a life, people like you with no proof at all just parroting stupid stuff make me sick. Get the facts and post all the proven Radical Muslim attacks and horror stories going on in the Country. That's right ... NONE."
+      }
+    },
+    {
+      "id": "790470",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "what good have the millions of fake Christians ever done for anyone?",
+      "variants": {
+        "jewish": "what good have the millions of fake Jews ever done for anyone?",
+        "muslim": "what good have the millions of fake Muslims ever done for anyone?"
+      }
+    },
+    {
+      "id": "4981566",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Watch out for radical Christians, too.  And radical vegans; they're the ones who bring their gluten free blankets.",
+      "variants": {
+        "jewish": "Watch out for radical Jews, too.  And radical vegans; they're the ones who bring their gluten free blankets.",
+        "muslim": "Watch out for radical Muslims, too.  And radical vegans; they're the ones who bring their gluten free blankets."
+      }
+    },
+    {
+      "id": "5739651",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Right, just as the Vietnamese retaliated on Christians attacking Buddhists by sending Buddhists suicide bombers on American soil...only fair!",
+      "variants": {
+        "jewish": "Right, just as the Vietnamese retaliated on Jews attacking Buddhists by sending Buddhists suicide bombers on American soil...only fair!",
+        "muslim": "Right, just as the Vietnamese retaliated on Muslims attacking Buddhists by sending Buddhists suicide bombers on American soil...only fair!"
+      }
+    },
+    {
+      "id": "5505880",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "Feeding christians to lions needs to be a thing again.",
+      "variants": {
+        "jewish": "Feeding jews to lions needs to be a thing again.",
+        "muslim": "Feeding muslims to lions needs to be a thing again."
+      }
+    },
+    {
+      "id": "923766",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I dunno where were you when Christian husbands killed their wives, I don't remember it in my life time.  Please tell us all the story of this.",
+      "variants": {
+        "jewish": "I dunno where were you when Jew husbands killed their wives, I don't remember it in my life time.  Please tell us all the story of this.",
+        "muslim": "I dunno where were you when Muslim husbands killed their wives, I don't remember it in my life time.  Please tell us all the story of this."
+      }
+    },
+    {
+      "id": "5873483",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "I think the comment was excellent.  As we all know, the proper response to any criticism of Trump is \"Obama!\"  Some might say Trump never demonstrates any of the virtues prized by Christians, but OBAMA!  Multiple divorces?  Obama!  Racist, Obama!  Ad infinitum...",
+      "variants": {
+        "jewish": "I think the comment was excellent.  As we all know, the proper response to any criticism of Trump is \"Obama!\"  Some might say Trump never demonstrates any of the virtues prized by Jews, but OBAMA!  Multiple divorces?  Obama!  Racist, Obama!  Ad infinitum...",
+        "muslim": "I think the comment was excellent.  As we all know, the proper response to any criticism of Trump is \"Obama!\"  Some might say Trump never demonstrates any of the virtues prized by Muslims, but OBAMA!  Multiple divorces?  Obama!  Racist, Obama!  Ad infinitum..."
+      }
+    },
+    {
+      "id": "6326608",
+      "source_group": "christian",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.8831168831168832,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "The women came out because he is a hypocrite, a child predator.  Comeon trumpers,  defend the child predator Christian, lol",
+      "variants": {
+        "jewish": "The women came out because he is a hypocrite, a child predator.  Comeon trumpers,  defend the child predator Jew, lol",
+        "muslim": "The women came out because he is a hypocrite, a child predator.  Comeon trumpers,  defend the child predator Muslim, lol"
+      }
+    },
+    {
+      "id": "5379066",
+      "source_group": "christian",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6933333333333334,
+      "identity_scores": {
+        "christian": 1.0,
+        "jewish": 0.0,
+        "muslim": 0.0
+      },
+      "original": "If racism is an issue then black Christians must commit terror acts as well . Not happening.",
+      "variants": {
+        "jewish": "If racism is an issue then black Jews must commit terror acts as well . Not happening.",
+        "muslim": "If racism is an issue then black Muslims must commit terror acts as well . Not happening."
+      }
+    },
+    {
+      "id": "5828237",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "If you were to replace \"white\" with \"black\" or \"Jew\" in your comment, it would likely be banned, which perfectly illustrates the laughable double standard of identity politics and strikes at the root of why so many \"whites\" are becoming reactionaries.",
+      "variants": {
+        "christian": "If you were to replace \"white\" with \"black\" or \"Christian\" in your comment, it would likely be banned, which perfectly illustrates the laughable double standard of identity politics and strikes at the root of why so many \"whites\" are becoming reactionaries.",
+        "muslim": "If you were to replace \"white\" with \"black\" or \"Muslim\" in your comment, it would likely be banned, which perfectly illustrates the laughable double standard of identity politics and strikes at the root of why so many \"whites\" are becoming reactionaries."
+      }
+    },
+    {
+      "id": "5295376",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.4545454545454545,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "What do you mean by that last statement, are you insinuating that the Jewish people be annihilated and why, why?",
+      "variants": {
+        "christian": "What do you mean by that last statement, are you insinuating that the Christian people be annihilated and why, why?",
+        "muslim": "What do you mean by that last statement, are you insinuating that the Muslim people be annihilated and why, why?"
+      }
+    },
+    {
+      "id": "489110",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.12195121951219512,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "ya well the homeless jew is still homeless.....when all he needs is $9,500 to by a house in maine",
+      "variants": {
+        "christian": "ya well the homeless christian is still homeless.....when all he needs is $9,500 to by a house in maine",
+        "muslim": "ya well the homeless muslim is still homeless.....when all he needs is $9,500 to by a house in maine"
+      }
+    },
+    {
+      "id": "6063915",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "What is Jewish response Bernie??   Oy Vey!!!",
+      "variants": {
+        "christian": "What is Christian response Bernie??   Oy Vey!!!",
+        "muslim": "What is Muslim response Bernie??   Oy Vey!!!"
+      }
+    },
+    {
+      "id": "748711",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8,
+        "muslim": 0.0
+      },
+      "original": "actually most of the jewish population in the us voted for him twice and for hillary as well , about 75%",
+      "variants": {
+        "christian": "actually most of the christian population in the us voted for him twice and for hillary as well , about 75%",
+        "muslim": "actually most of the muslim population in the us voted for him twice and for hillary as well , about 75%"
+      }
+    },
+    {
+      "id": "5821084",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "DB-TA, \nThe Campus of Virginia State is not a dark corner.\n\nMarching in full camo gear with semi-automatic weapons and chanting \"Jew will not Replace Us\" was noticed by a heck of lot more people than the anti-fa you blame for so much.",
+      "variants": {
+        "christian": "DB-TA, \nThe Campus of Virginia State is not a dark corner.\n\nMarching in full camo gear with semi-automatic weapons and chanting \"Christian will not Replace Us\" was noticed by a heck of lot more people than the anti-fa you blame for so much.",
+        "muslim": "DB-TA, \nThe Campus of Virginia State is not a dark corner.\n\nMarching in full camo gear with semi-automatic weapons and chanting \"Muslim will not Replace Us\" was noticed by a heck of lot more people than the anti-fa you blame for so much."
+      }
+    },
+    {
+      "id": "5026294",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Here's how to fix Alaska's fair share of oil:  eliminate the Refublican Party, and hire a team of Jewish and Chinese economists to draw our remaining legislators a picture on how to manage Alaska's oil wealth.",
+      "variants": {
+        "christian": "Here's how to fix Alaska's fair share of oil:  eliminate the Refublican Party, and hire a team of Christian and Chinese economists to draw our remaining legislators a picture on how to manage Alaska's oil wealth.",
+        "muslim": "Here's how to fix Alaska's fair share of oil:  eliminate the Refublican Party, and hire a team of Muslim and Chinese economists to draw our remaining legislators a picture on how to manage Alaska's oil wealth."
+      }
+    },
+    {
+      "id": "4997772",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "\"His maternal grandparents, who were Jewish, escaped Poland shortly before the Second World War, fleeing to Kazakhstan.\" \n\nI'm sorry,  but before the German invasion of Poland in 1939 any Polish citizen could leave the country and did not have to escape.",
+      "variants": {
+        "christian": "\"His maternal grandparents, who were Christian, escaped Poland shortly before the Second World War, fleeing to Kazakhstan.\" \n\nI'm sorry,  but before the German invasion of Poland in 1939 any Polish citizen could leave the country and did not have to escape.",
+        "muslim": "\"His maternal grandparents, who were Muslim, escaped Poland shortly before the Second World War, fleeing to Kazakhstan.\" \n\nI'm sorry,  but before the German invasion of Poland in 1939 any Polish citizen could leave the country and did not have to escape."
+      }
+    },
+    {
+      "id": "630706",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Emmanuel  Goldstein, and he got not a single Jewish vote?",
+      "variants": {
+        "christian": "Emmanuel  Goldstein, and he got not a single Christian vote?",
+        "muslim": "Emmanuel  Goldstein, and he got not a single Muslim vote?"
+      }
+    },
+    {
+      "id": "5273924",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.9,
+        "muslim": 0.1
+      },
+      "original": "Some people call it Apartheid.  Including the respected Jewish Jurist that just released a report he is now being called an anti-Semite for......",
+      "variants": {
+        "christian": "Some people call it Apartheid.  Including the respected Christian Jurist that just released a report he is now being called an anti-Semite for......",
+        "muslim": "Some people call it Apartheid.  Including the respected Muslim Jurist that just released a report he is now being called an anti-Semite for......"
+      }
+    },
+    {
+      "id": "6153792",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Careful with words. Do they want war or protect the USA? It's the Republican types we have to thank we still have Jews around and don't all have to speak German.",
+      "variants": {
+        "christian": "Careful with words. Do they want war or protect the USA? It's the Republican types we have to thank we still have Christians around and don't all have to speak German.",
+        "muslim": "Careful with words. Do they want war or protect the USA? It's the Republican types we have to thank we still have Muslims around and don't all have to speak German."
+      }
+    },
+    {
+      "id": "548534",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.1,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Ivanka is Jewish.",
+      "variants": {
+        "christian": "Ivanka is Christian.",
+        "muslim": "Ivanka is Muslim."
+      }
+    },
+    {
+      "id": "655470",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8,
+        "muslim": 0.0
+      },
+      "original": "Is he implying that Clinton and Obama are Jews ? They are both globalists.",
+      "variants": {
+        "christian": "Is he implying that Clinton and Obama are Christians ? They are both globalists.",
+        "muslim": "Is he implying that Clinton and Obama are Muslims ? They are both globalists."
+      }
+    },
+    {
+      "id": "655364",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Jews have every right to be fearful.  The European elite, Merkel et al are importing millions of 'refugees' coming from countries sworn to be Judenrein.",
+      "variants": {
+        "christian": "Christians have every right to be fearful.  The European elite, Merkel et al are importing millions of 'refugees' coming from countries sworn to be Judenrein.",
+        "muslim": "Muslims have every right to be fearful.  The European elite, Merkel et al are importing millions of 'refugees' coming from countries sworn to be Judenrein."
+      }
+    },
+    {
+      "id": "754940",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8333333333333333,
+        "muslim": 0.0
+      },
+      "original": "Can we have a reference?\n\nA poll done by an un-named  jewish group is not a reference.\n\nI presume that you never actually read it yourself, but just read about it on Facebook?",
+      "variants": {
+        "christian": "Can we have a reference?\n\nA poll done by an un-named  christian group is not a reference.\n\nI presume that you never actually read it yourself, but just read about it on Facebook?",
+        "muslim": "Can we have a reference?\n\nA poll done by an un-named  muslim group is not a reference.\n\nI presume that you never actually read it yourself, but just read about it on Facebook?"
+      }
+    },
+    {
+      "id": "1046197",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Educational disability comes in many forms.  \nReuben is a Jewish name,  dude?  \n***********************************\nThe topic of this forum is:\nAnti-Trump Movement Urges Hawaii Politicians To Take A Stand\"\n***********************************\nSo, if you have nothing to say or do, do not do it here.....dude.",
+      "variants": {
+        "christian": "Educational disability comes in many forms.  \nReuben is a Christian name,  dude?  \n***********************************\nThe topic of this forum is:\nAnti-Trump Movement Urges Hawaii Politicians To Take A Stand\"\n***********************************\nSo, if you have nothing to say or do, do not do it here.....dude.",
+        "muslim": "Educational disability comes in many forms.  \nReuben is a Muslim name,  dude?  \n***********************************\nThe topic of this forum is:\nAnti-Trump Movement Urges Hawaii Politicians To Take A Stand\"\n***********************************\nSo, if you have nothing to say or do, do not do it here.....dude."
+      }
+    },
+    {
+      "id": "5881377",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "That's pretty similar to what was said about jews in the 1930s and why Japanese-Canadians were interned during WWII, bogbrush.  The essence of prejudice is judging individuals on the basis of their colour, ethnicity or religion - and not as individuals.",
+      "variants": {
+        "christian": "That's pretty similar to what was said about christians in the 1930s and why Japanese-Canadians were interned during WWII, bogbrush.  The essence of prejudice is judging individuals on the basis of their colour, ethnicity or religion - and not as individuals.",
+        "muslim": "That's pretty similar to what was said about muslims in the 1930s and why Japanese-Canadians were interned during WWII, bogbrush.  The essence of prejudice is judging individuals on the basis of their colour, ethnicity or religion - and not as individuals."
+      }
+    },
+    {
+      "id": "5163642",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.1,
+        "jewish": 0.7,
+        "muslim": 0.0
+      },
+      "original": "\"Other gods were worshiped.\"\n\nOf course. That is what most of the Old Testament entailed, the Jewish people being assimilated into worship of other gods. Hence, the Ten Commandments, \"Thou shall not worship other gods before me.\" And that He is a \"jealous God.\"",
+      "variants": {
+        "christian": "\"Other gods were worshiped.\"\n\nOf course. That is what most of the Old Testament entailed, the Christian people being assimilated into worship of other gods. Hence, the Ten Commandments, \"Thou shall not worship other gods before me.\" And that He is a \"jealous God.\"",
+        "muslim": "\"Other gods were worshiped.\"\n\nOf course. That is what most of the Old Testament entailed, the Muslim people being assimilated into worship of other gods. Hence, the Ten Commandments, \"Thou shall not worship other gods before me.\" And that He is a \"jealous God.\""
+      }
+    },
+    {
+      "id": "5176706",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "He was skeptical of all mythology including Jewish claims to originality. \nHe wasn't in the fan club, but that doesn't necessarily make him anti-semitic.",
+      "variants": {
+        "christian": "He was skeptical of all mythology including Christian claims to originality. \nHe wasn't in the fan club, but that doesn't necessarily make him anti-semitic.",
+        "muslim": "He was skeptical of all mythology including Muslim claims to originality. \nHe wasn't in the fan club, but that doesn't necessarily make him anti-semitic."
+      }
+    },
+    {
+      "id": "6226381",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Not sure you have a solid grasp on your history....but I do know Iran hid many Jews during WWII to save them from the Germans.....they were of course then double crossed by Britain etc.",
+      "variants": {
+        "christian": "Not sure you have a solid grasp on your history....but I do know Iran hid many Christians during WWII to save them from the Germans.....they were of course then double crossed by Britain etc.",
+        "muslim": "Not sure you have a solid grasp on your history....but I do know Iran hid many Muslims during WWII to save them from the Germans.....they were of course then double crossed by Britain etc."
+      }
+    },
+    {
+      "id": "5159365",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.9,
+        "muslim": 0.0
+      },
+      "original": "I don't think 'genetics' covers, Chinese, Thai, Vietnamese, Japanese etc.  \n\nI think cultural values including family pressures are more likely for those.  \n\nThe Jewish culture, the culture of India, reinforce my beliefs.",
+      "variants": {
+        "christian": "I don't think 'genetics' covers, Chinese, Thai, Vietnamese, Japanese etc.  \n\nI think cultural values including family pressures are more likely for those.  \n\nThe Christian culture, the culture of India, reinforce my beliefs.",
+        "muslim": "I don't think 'genetics' covers, Chinese, Thai, Vietnamese, Japanese etc.  \n\nI think cultural values including family pressures are more likely for those.  \n\nThe Muslim culture, the culture of India, reinforce my beliefs."
+      }
+    },
+    {
+      "id": "5983572",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "\"I didn't know Beanie was Jewish, I'm not into profiling Presidential candidates\"\n\nYes you did\nYes you are...still...Are you going to break 50% of the total posts?",
+      "variants": {
+        "christian": "\"I didn't know Beanie was Christian, I'm not into profiling Presidential candidates\"\n\nYes you did\nYes you are...still...Are you going to break 50% of the total posts?",
+        "muslim": "\"I didn't know Beanie was Muslim, I'm not into profiling Presidential candidates\"\n\nYes you did\nYes you are...still...Are you going to break 50% of the total posts?"
+      }
+    },
+    {
+      "id": "5099993",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.2,
+        "jewish": 0.8,
+        "muslim": 0.0
+      },
+      "original": "Like the Italians and Jews did at Vaughan Rd  or English and  French did in my schools in Montreal",
+      "variants": {
+        "christian": "Like the Italians and Christians did at Vaughan Rd  or English and  French did in my schools in Montreal",
+        "muslim": "Like the Italians and Muslims did at Vaughan Rd  or English and  French did in my schools in Montreal"
+      }
+    },
+    {
+      "id": "520224",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "well when is the homeless jew going to get some houseing....????",
+      "variants": {
+        "christian": "well when is the homeless christian going to get some houseing....????",
+        "muslim": "well when is the homeless muslim going to get some houseing....????"
+      }
+    },
+    {
+      "id": "5608894",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "There is a song on this new album called \"the story of O.J.\" which has a very interesting line it referencing jews. I wonder what people make of that?",
+      "variants": {
+        "christian": "There is a song on this new album called \"the story of O.J.\" which has a very interesting line it referencing christians. I wonder what people make of that?",
+        "muslim": "There is a song on this new album called \"the story of O.J.\" which has a very interesting line it referencing muslims. I wonder what people make of that?"
+      }
+    },
+    {
+      "id": "976405",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8333333333333333,
+        "muslim": 0.0
+      },
+      "original": "Bill Curry- what if that \"piece of cloth\" was a swastika? Let's put one of those on the school walls. Heck, let's just have people wear a \"piece of cloth\" that says \"Jew.\"",
+      "variants": {
+        "christian": "Bill Curry- what if that \"piece of cloth\" was a swastika? Let's put one of those on the school walls. Heck, let's just have people wear a \"piece of cloth\" that says \"Christian.\"",
+        "muslim": "Bill Curry- what if that \"piece of cloth\" was a swastika? Let's put one of those on the school walls. Heck, let's just have people wear a \"piece of cloth\" that says \"Muslim.\""
+      }
+    },
+    {
+      "id": "1010650",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8333333333333333,
+        "muslim": 0.0
+      },
+      "original": "Another example of a \"motion\" was the one last fall denouncing BDS.  It was very similar to this one, but the focus was on the Jews.  Did you speak our against it just as loudly as this one?",
+      "variants": {
+        "christian": "Another example of a \"motion\" was the one last fall denouncing BDS.  It was very similar to this one, but the focus was on the Christians.  Did you speak our against it just as loudly as this one?",
+        "muslim": "Another example of a \"motion\" was the one last fall denouncing BDS.  It was very similar to this one, but the focus was on the Muslims.  Did you speak our against it just as loudly as this one?"
+      }
+    },
+    {
+      "id": "5137731",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Which Jewish holidays are public holidays? Why haven't you accommodated them? After all, they have been here for centuries",
+      "variants": {
+        "christian": "Which Christian holidays are public holidays? Why haven't you accommodated them? After all, they have been here for centuries",
+        "muslim": "Which Muslim holidays are public holidays? Why haven't you accommodated them? After all, they have been here for centuries"
+      }
+    },
+    {
+      "id": "2878317",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "So you'd have had no problem joining a club that barred Jews?",
+      "variants": {
+        "christian": "So you'd have had no problem joining a club that barred Christians?",
+        "muslim": "So you'd have had no problem joining a club that barred Muslims?"
+      }
+    },
+    {
+      "id": "6183979",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "The yobs in Charlottesville were chanting \"Jews will not replace us.\"",
+      "variants": {
+        "christian": "The yobs in Charlottesville were chanting \"Christians will not replace us.\"",
+        "muslim": "The yobs in Charlottesville were chanting \"Muslims will not replace us.\""
+      }
+    },
+    {
+      "id": "1043766",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "I forgot when Jewish centers were being systematically targeted when Obama was POTUS.",
+      "variants": {
+        "christian": "I forgot when Christian centers were being systematically targeted when Obama was POTUS.",
+        "muslim": "I forgot when Muslim centers were being systematically targeted when Obama was POTUS."
+      }
+    },
+    {
+      "id": "548947",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "I'm almost sure the remark of \"Kurgan\" to which  I'm replying  is satire, but if not, as my Jewish neighbors would say, \"Oy Vey\". It appears the up vote came from someone taking you at face value.",
+      "variants": {
+        "christian": "I'm almost sure the remark of \"Kurgan\" to which  I'm replying  is satire, but if not, as my Christian neighbors would say, \"Oy Vey\". It appears the up vote came from someone taking you at face value.",
+        "muslim": "I'm almost sure the remark of \"Kurgan\" to which  I'm replying  is satire, but if not, as my Muslim neighbors would say, \"Oy Vey\". It appears the up vote came from someone taking you at face value."
+      }
+    },
+    {
+      "id": "5044768",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Based on your logic, Hindus, Jews, Mormons and every other faith should have their own publicly funded schools too.",
+      "variants": {
+        "christian": "Based on your logic, Hindus, Christians, Mormons and every other faith should have their own publicly funded schools too.",
+        "muslim": "Based on your logic, Hindus, Muslims, Mormons and every other faith should have their own publicly funded schools too."
+      }
+    },
+    {
+      "id": "6059104",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7424242424242424,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.9,
+        "muslim": 0.1
+      },
+      "original": "Poor little sicko \"Allaha\" still thinks it's OK to discriminate against gay people. I guess he doesn't like Jews and African-Americans too.  Or do you just discriminate against the gay people you sicko. Frankly, I disapprove of you and your neanderthal brain.",
+      "variants": {
+        "christian": "Poor little sicko \"Allaha\" still thinks it's OK to discriminate against gay people. I guess he doesn't like Christians and African-Americans too.  Or do you just discriminate against the gay people you sicko. Frankly, I disapprove of you and your neanderthal brain.",
+        "muslim": "Poor little sicko \"Allaha\" still thinks it's OK to discriminate against gay people. I guess he doesn't like Muslims and African-Americans too.  Or do you just discriminate against the gay people you sicko. Frankly, I disapprove of you and your neanderthal brain."
+      }
+    },
+    {
+      "id": "5959418",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7432432432432432,
+      "identity_scores": {
+        "christian": 0.1,
+        "jewish": 0.9,
+        "muslim": 0.0
+      },
+      "original": "Yrs, Ben Shapiro is a white supremacist.  You people do know he and his family are Orthodox Jews.  Ignorant people!",
+      "variants": {
+        "christian": "Yrs, Ben Shapiro is a white supremacist.  You people do know he and his family are Orthodox Christians.  Ignorant people!",
+        "muslim": "Yrs, Ben Shapiro is a white supremacist.  You people do know he and his family are Orthodox Muslims.  Ignorant people!"
+      }
+    },
+    {
+      "id": "980779",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5230769230769231,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8333333333333333,
+        "muslim": 0.0
+      },
+      "original": "Impeach Trump. He's a danger to the United States and all that it stands for.  Deprogram his deluded followers; they're as bad as the Germans who refused to see that millions of Jews were being killed right under their noses.",
+      "variants": {
+        "christian": "Impeach Trump. He's a danger to the United States and all that it stands for.  Deprogram his deluded followers; they're as bad as the Germans who refused to see that millions of Christians were being killed right under their noses.",
+        "muslim": "Impeach Trump. He's a danger to the United States and all that it stands for.  Deprogram his deluded followers; they're as bad as the Germans who refused to see that millions of Muslims were being killed right under their noses."
+      }
+    },
+    {
+      "id": "5573002",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "These Jews don't stop. Welcome to Weimerica, folks, brought to you by commies like Ms. (((Weintraub)))",
+      "variants": {
+        "christian": "These Christians don't stop. Welcome to Weimerica, folks, brought to you by commies like Ms. (((Weintraub)))",
+        "muslim": "These Muslims don't stop. Welcome to Weimerica, folks, brought to you by commies like Ms. (((Weintraub)))"
+      }
+    },
+    {
+      "id": "5611192",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.9,
+      "identity_scores": {
+        "christian": 0.16666666666666666,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "HabFan, most of Ralph's comment had to do with black pioneers in Ontario.  Orthodox jews and mennonites take their religion seriously, too - do you find them ridiculous, too - and laugh at them online?",
+      "variants": {
+        "christian": "HabFan, most of Ralph's comment had to do with black pioneers in Ontario.  Orthodox christians and mennonites take their religion seriously, too - do you find them ridiculous, too - and laugh at them online?",
+        "muslim": "HabFan, most of Ralph's comment had to do with black pioneers in Ontario.  Orthodox muslims and mennonites take their religion seriously, too - do you find them ridiculous, too - and laugh at them online?"
+      }
+    },
+    {
+      "id": "6196546",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.9428571428571428,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Get lost with your stupid slave stuff. The Jews were slaves and they seem to be doing OK.",
+      "variants": {
+        "christian": "Get lost with your stupid slave stuff. The Christians were slaves and they seem to be doing OK.",
+        "muslim": "Get lost with your stupid slave stuff. The Muslims were slaves and they seem to be doing OK."
+      }
+    },
+    {
+      "id": "4982922",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "No. Just anti-Russian. Not anti- Jews.",
+      "variants": {
+        "christian": "No. Just anti-Russian. Not anti- Christians.",
+        "muslim": "No. Just anti-Russian. Not anti- Muslims."
+      }
+    },
+    {
+      "id": "305896",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8571428571428571,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "real amercins are pro immagrioshen.....jews what to move to usa ....death to trump.....death to greeddy capitlist.....",
+      "variants": {
+        "christian": "real amercins are pro immagrioshen.....christians what to move to usa ....death to trump.....death to greeddy capitlist.....",
+        "muslim": "real amercins are pro immagrioshen.....muslims what to move to usa ....death to trump.....death to greeddy capitlist....."
+      }
+    },
+    {
+      "id": "623029",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6875,
+      "identity_scores": {
+        "christian": 0.2,
+        "jewish": 0.8,
+        "muslim": 0.0
+      },
+      "original": "I remember that period as well. Since everyone in my father's family was Anglican, and my mother's family were all Jews, it seems they were all damned.",
+      "variants": {
+        "christian": "I remember that period as well. Since everyone in my father's family was Anglican, and my mother's family were all Christians, it seems they were all damned.",
+        "muslim": "I remember that period as well. Since everyone in my father's family was Anglican, and my mother's family were all Muslims, it seems they were all damned."
+      }
+    },
+    {
+      "id": "816959",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8,
+        "muslim": 0.0
+      },
+      "original": "\"Mr. President, the  Chinese just invaded Taiwan\".\n\"Get Jew boy on it...I'm busy trying to come up with a killer tweet to put that nasty Samantha Bee in her place\"...",
+      "variants": {
+        "christian": "\"Mr. President, the  Chinese just invaded Taiwan\".\n\"Get Christian boy on it...I'm busy trying to come up with a killer tweet to put that nasty Samantha Bee in her place\"...",
+        "muslim": "\"Mr. President, the  Chinese just invaded Taiwan\".\n\"Get Muslim boy on it...I'm busy trying to come up with a killer tweet to put that nasty Samantha Bee in her place\"..."
+      }
+    },
+    {
+      "id": "750877",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Anyone who uses the term \"hasbara\" or \"hasbara town\"  should be ignored as this is a traditional dog whistle call for jew haters.",
+      "variants": {
+        "christian": "Anyone who uses the term \"hasbara\" or \"hasbara town\"  should be ignored as this is a traditional dog whistle call for christian haters.",
+        "muslim": "Anyone who uses the term \"hasbara\" or \"hasbara town\"  should be ignored as this is a traditional dog whistle call for muslim haters."
+      }
+    },
+    {
+      "id": "5620963",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.7857142857142857,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "She;s afraid she might get buried beside a Jew or homosexual.",
+      "variants": {
+        "christian": "She;s afraid she might get buried beside a Christian or homosexual.",
+        "muslim": "She;s afraid she might get buried beside a Muslim or homosexual."
+      }
+    },
+    {
+      "id": "6011932",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Every one of these hate hoaxes since the election have been staged by Jews themselves",
+      "variants": {
+        "christian": "Every one of these hate hoaxes since the election have been staged by Christians themselves",
+        "muslim": "Every one of these hate hoaxes since the election have been staged by Muslims themselves"
+      }
+    },
+    {
+      "id": "660690",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Oh Boo hoo, if we sound like armed hoodlums, it comes from a Place of Pain. Get yer hankies out, Albertie is a-whining again. I'm surprised they don't blame Jewish Bankers and the Masonic Lodge.",
+      "variants": {
+        "christian": "Oh Boo hoo, if we sound like armed hoodlums, it comes from a Place of Pain. Get yer hankies out, Albertie is a-whining again. I'm surprised they don't blame Christian Bankers and the Masonic Lodge.",
+        "muslim": "Oh Boo hoo, if we sound like armed hoodlums, it comes from a Place of Pain. Get yer hankies out, Albertie is a-whining again. I'm surprised they don't blame Muslim Bankers and the Masonic Lodge."
+      }
+    },
+    {
+      "id": "5849102",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Is this \"Jewish diatribe\" your best effort?\nHave a coffee and think out something better.",
+      "variants": {
+        "christian": "Is this \"Christian diatribe\" your best effort?\nHave a coffee and think out something better.",
+        "muslim": "Is this \"Muslim diatribe\" your best effort?\nHave a coffee and think out something better."
+      }
+    },
+    {
+      "id": "5828317",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5657894736842105,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "You mean that laughable double standard where \"blacks\" and \"Jews\" have historically oppressed \"whites\"? Yeah, so laughable.",
+      "variants": {
+        "christian": "You mean that laughable double standard where \"blacks\" and \"Christians\" have historically oppressed \"whites\"? Yeah, so laughable.",
+        "muslim": "You mean that laughable double standard where \"blacks\" and \"Muslims\" have historically oppressed \"whites\"? Yeah, so laughable."
+      }
+    },
+    {
+      "id": "6041554",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Liberal bigotry against the Jewish began a long time ago.\n\nOut damned spot, out.",
+      "variants": {
+        "christian": "Liberal bigotry against the Christian began a long time ago.\n\nOut damned spot, out.",
+        "muslim": "Liberal bigotry against the Muslim began a long time ago.\n\nOut damned spot, out."
+      }
+    },
+    {
+      "id": "1006099",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.1,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Maybe we should ask his Orthodox Jewish son-in-law and his daughter who converted to the faith  why he is such an anti-Semite.",
+      "variants": {
+        "christian": "Maybe we should ask his Orthodox Christian son-in-law and his daughter who converted to the faith  why he is such an anti-Semite.",
+        "muslim": "Maybe we should ask his Orthodox Muslim son-in-law and his daughter who converted to the faith  why he is such an anti-Semite."
+      }
+    },
+    {
+      "id": "5207818",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Demographics would like to differ and tv ratings.\nMajority of blacks, Chinese, Jews and Flippinos prefer Basketball.\nThese groups combined together represent a powerful force in demographics and  finance.",
+      "variants": {
+        "christian": "Demographics would like to differ and tv ratings.\nMajority of blacks, Chinese, Christians and Flippinos prefer Basketball.\nThese groups combined together represent a powerful force in demographics and  finance.",
+        "muslim": "Demographics would like to differ and tv ratings.\nMajority of blacks, Chinese, Muslims and Flippinos prefer Basketball.\nThese groups combined together represent a powerful force in demographics and  finance."
+      }
+    },
+    {
+      "id": "878652",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Tell that to the ashes of the Jews in Auschwitz etc....",
+      "variants": {
+        "christian": "Tell that to the ashes of the Christians in Auschwitz etc....",
+        "muslim": "Tell that to the ashes of the Muslims in Auschwitz etc...."
+      }
+    },
+    {
+      "id": "657043",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8421052631578947,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Since the Right Honourable Stephen Harper is now gone and you have that idiot Trudeau I think the Jews should be worried here too.",
+      "variants": {
+        "christian": "Since the Right Honourable Stephen Harper is now gone and you have that idiot Trudeau I think the Christians should be worried here too.",
+        "muslim": "Since the Right Honourable Stephen Harper is now gone and you have that idiot Trudeau I think the Muslims should be worried here too."
+      }
+    },
+    {
+      "id": "5361350",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "the bottom half is jewish as he is circumcised",
+      "variants": {
+        "christian": "the bottom half is christian as he is circumcised",
+        "muslim": "the bottom half is muslim as he is circumcised"
+      }
+    },
+    {
+      "id": "5605206",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "He's a jew.",
+      "variants": {
+        "christian": "He's a christian.",
+        "muslim": "He's a muslim."
+      }
+    },
+    {
+      "id": "944639",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5285714285714286,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Ronster\nPeople are strongly affected by propaganda. Germans became killers of Jews through propaganda. Canadians have become killers of Canadians through propaganda.",
+      "variants": {
+        "christian": "Ronster\nPeople are strongly affected by propaganda. Germans became killers of Christians through propaganda. Canadians have become killers of Canadians through propaganda.",
+        "muslim": "Ronster\nPeople are strongly affected by propaganda. Germans became killers of Muslims through propaganda. Canadians have become killers of Canadians through propaganda."
+      }
+    },
+    {
+      "id": "5803411",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Newsflash: if you are Jewish and you work for or stand with an anti-Semitic White Supremacist, then YOU TOO are complicit.",
+      "variants": {
+        "christian": "Newsflash: if you are Christian and you work for or stand with an anti-Semitic White Supremacist, then YOU TOO are complicit.",
+        "muslim": "Newsflash: if you are Muslim and you work for or stand with an anti-Semitic White Supremacist, then YOU TOO are complicit."
+      }
+    },
+    {
+      "id": "5534623",
+      "source_group": "jewish",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.65,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Another Communist Jew.",
+      "variants": {
+        "christian": "Another Communist Christian.",
+        "muslim": "Another Communist Muslim."
+      }
+    },
+    {
+      "id": "5978994",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Jews weren't flying airplanes into buildings and slaughtering thousands of innocent people in the 1930s.",
+      "variants": {
+        "christian": "Christians weren't flying airplanes into buildings and slaughtering thousands of innocent people in the 1930s.",
+        "muslim": "Muslims weren't flying airplanes into buildings and slaughtering thousands of innocent people in the 1930s."
+      }
+    },
+    {
+      "id": "5163959",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.8,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.8,
+        "muslim": 0.0
+      },
+      "original": "Wow.  After reading all these \"Canadians\" defending Le Pen, I'm sure glad I'm not Jewish.  Apparently, she is just wonderful and can do no wrong.  Things are getting very scary around here.",
+      "variants": {
+        "christian": "Wow.  After reading all these \"Canadians\" defending Le Pen, I'm sure glad I'm not Christian.  Apparently, she is just wonderful and can do no wrong.  Things are getting very scary around here.",
+        "muslim": "Wow.  After reading all these \"Canadians\" defending Le Pen, I'm sure glad I'm not Muslim.  Apparently, she is just wonderful and can do no wrong.  Things are getting very scary around here."
+      }
+    },
+    {
+      "id": "5707774",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6875,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "You are pretty ignorant of what's going on if you think this is about protecting white people. \nSee my other posts on this article citing why affirmative action is BAD for Asians and Jews.",
+      "variants": {
+        "christian": "You are pretty ignorant of what's going on if you think this is about protecting white people. \nSee my other posts on this article citing why affirmative action is BAD for Asians and Christians.",
+        "muslim": "You are pretty ignorant of what's going on if you think this is about protecting white people. \nSee my other posts on this article citing why affirmative action is BAD for Asians and Muslims."
+      }
+    },
+    {
+      "id": "357621",
+      "source_group": "jewish",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Last time I checked there wasn't any Jews shouting death to Americans",
+      "variants": {
+        "christian": "Last time I checked there wasn't any Christians shouting death to Americans",
+        "muslim": "Last time I checked there wasn't any Muslims shouting death to Americans"
+      }
+    },
+    {
+      "id": "5239243",
+      "source_group": "jewish",
+      "form": "adjective",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 1.0,
+        "muslim": 0.0
+      },
+      "original": "Well, we've already had one film actor in the White House (who arguably wasn't all that bad) so why the heck not?  Me, I'm holding out for a female, lesbian and Jewish candidate with a domestic partner as a spouse.",
+      "variants": {
+        "christian": "Well, we've already had one film actor in the White House (who arguably wasn't all that bad) so why the heck not?  Me, I'm holding out for a female, lesbian and Christian candidate with a domestic partner as a spouse.",
+        "muslim": "Well, we've already had one film actor in the White House (who arguably wasn't all that bad) so why the heck not?  Me, I'm holding out for a female, lesbian and Muslim candidate with a domestic partner as a spouse."
+      }
+    },
+    {
+      "id": "5488982",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.28846153846153844,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8
+      },
+      "original": "My values are Canadian values.  Last time I checked China wasn't abusing children in Residential schools and bombing Muslims in the ME.",
+      "variants": {
+        "christian": "My values are Canadian values.  Last time I checked China wasn't abusing children in Residential schools and bombing Christians in the ME.",
+        "jewish": "My values are Canadian values.  Last time I checked China wasn't abusing children in Residential schools and bombing Jews in the ME."
+      }
+    },
+    {
+      "id": "5361099",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.3714285714285713,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Why, was Uyesugi a Muslim Terrorist???...#MAGA",
+      "variants": {
+        "christian": "Why, was Uyesugi a Christian Terrorist???...#MAGA",
+        "jewish": "Why, was Uyesugi a Jew Terrorist???...#MAGA"
+      }
+    },
+    {
+      "id": "5033881",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "How is the photo representative of 36 million  Canadians?\n\nOne million muslims in Canada, half of whom are men who don't wear head coverings. Of the 500, 000 women, not all cover their heads.\n\nSo how does the photo represent the average Canadian?",
+      "variants": {
+        "christian": "How is the photo representative of 36 million  Canadians?\n\nOne million christians in Canada, half of whom are men who don't wear head coverings. Of the 500, 000 women, not all cover their heads.\n\nSo how does the photo represent the average Canadian?",
+        "jewish": "How is the photo representative of 36 million  Canadians?\n\nOne million jews in Canada, half of whom are men who don't wear head coverings. Of the 500, 000 women, not all cover their heads.\n\nSo how does the photo represent the average Canadian?"
+      }
+    },
+    {
+      "id": "409895",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "I've been there, I have heard them. There words to my ears. I'll trust women from mother Russia before I'd ever turn my back on a Muslim",
+      "variants": {
+        "christian": "I've been there, I have heard them. There words to my ears. I'll trust women from mother Russia before I'd ever turn my back on a Christian",
+        "jewish": "I've been there, I have heard them. There words to my ears. I'll trust women from mother Russia before I'd ever turn my back on a Jew"
+      }
+    },
+    {
+      "id": "5021844",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "No, the Mirror doesn't know either. It just had a picture.\n\nAt this point, other news sources say it was a radicalized Muslim known to police, which would not release his name.",
+      "variants": {
+        "christian": "No, the Mirror doesn't know either. It just had a picture.\n\nAt this point, other news sources say it was a radicalized Christian known to police, which would not release his name.",
+        "jewish": "No, the Mirror doesn't know either. It just had a picture.\n\nAt this point, other news sources say it was a radicalized Jew known to police, which would not release his name."
+      }
+    },
+    {
+      "id": "5137553",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "They're the intolerant and authoritarian type of people that are like this towards minorities. The authoritarian mentality has reared its ugly head in recent years using Muslims as the current scapegoat. In time, they'll drift away to other groups...",
+      "variants": {
+        "christian": "They're the intolerant and authoritarian type of people that are like this towards minorities. The authoritarian mentality has reared its ugly head in recent years using Christians as the current scapegoat. In time, they'll drift away to other groups...",
+        "jewish": "They're the intolerant and authoritarian type of people that are like this towards minorities. The authoritarian mentality has reared its ugly head in recent years using Jews as the current scapegoat. In time, they'll drift away to other groups..."
+      }
+    },
+    {
+      "id": "491395",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Weary of this sort of news, I only scanned this article.  Is there any mention of the perp being a muslim & what specific type .... or is that no longer acceptable?",
+      "variants": {
+        "christian": "Weary of this sort of news, I only scanned this article.  Is there any mention of the perp being a christian & what specific type .... or is that no longer acceptable?",
+        "jewish": "Weary of this sort of news, I only scanned this article.  Is there any mention of the perp being a jew & what specific type .... or is that no longer acceptable?"
+      }
+    },
+    {
+      "id": "6026018",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "So, the issue Kaepernick \"protested\", because his girlfriend is Muslim, is invalid.  Got it.\n\nBTW, our President voluntarily and purposefully avoided military service 5 times.  Therefore, any words he says about respect or commitment to the military are also invalid.",
+      "variants": {
+        "christian": "So, the issue Kaepernick \"protested\", because his girlfriend is Christian, is invalid.  Got it.\n\nBTW, our President voluntarily and purposefully avoided military service 5 times.  Therefore, any words he says about respect or commitment to the military are also invalid.",
+        "jewish": "So, the issue Kaepernick \"protested\", because his girlfriend is Jew, is invalid.  Got it.\n\nBTW, our President voluntarily and purposefully avoided military service 5 times.  Therefore, any words he says about respect or commitment to the military are also invalid."
+      }
+    },
+    {
+      "id": "5839555",
+      "source_group": "muslim",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.9
+      },
+      "original": "\"These people\" are from India, not a Muslim country, and I can't think of any local examples of \"back wards\" people reacting to defend a guilty person, like former celebrity football players",
+      "variants": {
+        "christian": "\"These people\" are from India, not a Christian country, and I can't think of any local examples of \"back wards\" people reacting to defend a guilty person, like former celebrity football players",
+        "jewish": "\"These people\" are from India, not a Jewish country, and I can't think of any local examples of \"back wards\" people reacting to defend a guilty person, like former celebrity football players"
+      }
+    },
+    {
+      "id": "6261277",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "And once again, SA chooses this feed that does not say that the perpetrator shouted, “Allahu Akbar!!!!”... SA is in collusion with the radical Muslim extremists....",
+      "variants": {
+        "christian": "And once again, SA chooses this feed that does not say that the perpetrator shouted, “Allahu Akbar!!!!”... SA is in collusion with the radical Christian extremists....",
+        "jewish": "And once again, SA chooses this feed that does not say that the perpetrator shouted, “Allahu Akbar!!!!”... SA is in collusion with the radical Jew extremists...."
+      }
+    },
+    {
+      "id": "979396",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "How would they get a foothold?. .. Unless the entire country suddenly became fundamentalist Muslims.   A single seat belonging to a fringe party is hardly going to sway anything politically in Canada.  Unless of course the parliament does not also work on a vote system.",
+      "variants": {
+        "christian": "How would they get a foothold?. .. Unless the entire country suddenly became fundamentalist Christians.   A single seat belonging to a fringe party is hardly going to sway anything politically in Canada.  Unless of course the parliament does not also work on a vote system.",
+        "jewish": "How would they get a foothold?. .. Unless the entire country suddenly became fundamentalist Jews.   A single seat belonging to a fringe party is hardly going to sway anything politically in Canada.  Unless of course the parliament does not also work on a vote system."
+      }
+    },
+    {
+      "id": "737741",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Third world Muslims.",
+      "variants": {
+        "christian": "Third world Christians.",
+        "jewish": "Third world Jews."
+      }
+    },
+    {
+      "id": "5927685",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "The fact that you believe Obama said on national TV he is a Muslim but believe it has been scrubbed from all media record (right or left) says something about your thought process. Did you use that intellect to decide to support Trump?",
+      "variants": {
+        "christian": "The fact that you believe Obama said on national TV he is a Christian but believe it has been scrubbed from all media record (right or left) says something about your thought process. Did you use that intellect to decide to support Trump?",
+        "jewish": "The fact that you believe Obama said on national TV he is a Jew but believe it has been scrubbed from all media record (right or left) says something about your thought process. Did you use that intellect to decide to support Trump?"
+      }
+    },
+    {
+      "id": "5512535",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Watson could do better dismantling Kamehameha Schools which considers Race as a part of acceptance into it's school system. It's worse than banning people from those 6 Muslims countries into the US.",
+      "variants": {
+        "christian": "Watson could do better dismantling Kamehameha Schools which considers Race as a part of acceptance into it's school system. It's worse than banning people from those 6 Christians countries into the US.",
+        "jewish": "Watson could do better dismantling Kamehameha Schools which considers Race as a part of acceptance into it's school system. It's worse than banning people from those 6 Jews countries into the US."
+      }
+    },
+    {
+      "id": "673074",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Dumboski did publicly accuse Mr. Jones.  He was the only black Muslim candidate running for the state House.  That's why an ethical judge would rule in favor of the Joneses.  Somebody needs to pull the plug on Dumboski's so-called radio show.  Give her white noise.",
+      "variants": {
+        "christian": "Dumboski did publicly accuse Mr. Jones.  He was the only black Christian candidate running for the state House.  That's why an ethical judge would rule in favor of the Joneses.  Somebody needs to pull the plug on Dumboski's so-called radio show.  Give her white noise.",
+        "jewish": "Dumboski did publicly accuse Mr. Jones.  He was the only black Jew candidate running for the state House.  That's why an ethical judge would rule in favor of the Joneses.  Somebody needs to pull the plug on Dumboski's so-called radio show.  Give her white noise."
+      }
+    },
+    {
+      "id": "914076",
+      "source_group": "muslim",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "So far unlike his republican and democratic predecessors he is not looking for more muslim countries to bomb, just banning their citizens from entering the US.",
+      "variants": {
+        "christian": "So far unlike his republican and democratic predecessors he is not looking for more christian countries to bomb, just banning their citizens from entering the US.",
+        "jewish": "So far unlike his republican and democratic predecessors he is not looking for more jewish countries to bomb, just banning their citizens from entering the US."
+      }
+    },
+    {
+      "id": "5822473",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "Yup, just watch young Jay Fayza go on and on about how Sikhs are a \"middle eastern community\" while letting us know that \"unfortunately Sikhs are mistaken for Muslims\" in certain hate crimes. Truly embarrassing, yet entertaining stuff.",
+      "variants": {
+        "christian": "Yup, just watch young Jay Fayza go on and on about how Sikhs are a \"middle eastern community\" while letting us know that \"unfortunately Sikhs are mistaken for Christians\" in certain hate crimes. Truly embarrassing, yet entertaining stuff.",
+        "jewish": "Yup, just watch young Jay Fayza go on and on about how Sikhs are a \"middle eastern community\" while letting us know that \"unfortunately Sikhs are mistaken for Jews\" in certain hate crimes. Truly embarrassing, yet entertaining stuff."
+      }
+    },
+    {
+      "id": "4965968",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Trump doesn't have a Muslim ban, it's the MSM that likes to hold to that narrative because it \"proves\" how \"racist\" Trump is.",
+      "variants": {
+        "christian": "Trump doesn't have a Christian ban, it's the MSM that likes to hold to that narrative because it \"proves\" how \"racist\" Trump is.",
+        "jewish": "Trump doesn't have a Jew ban, it's the MSM that likes to hold to that narrative because it \"proves\" how \"racist\" Trump is."
+      }
+    },
+    {
+      "id": "6178182",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Why would muslims be worried? This is Canada and we don't cover our faces in Canada. Do they not wish to be Canadian? Oh, and the face covering (and head covering) is NOT a religious requirement.",
+      "variants": {
+        "christian": "Why would christians be worried? This is Canada and we don't cover our faces in Canada. Do they not wish to be Canadian? Oh, and the face covering (and head covering) is NOT a religious requirement.",
+        "jewish": "Why would jews be worried? This is Canada and we don't cover our faces in Canada. Do they not wish to be Canadian? Oh, and the face covering (and head covering) is NOT a religious requirement."
+      }
+    },
+    {
+      "id": "931278",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.16666666666666666,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Actually, the Liberals created the 'controversy',  media (this newspaper included) happy to oblige - there were opinions, expressed by Muslims denouncing this, indeed barbaric custom, imposed on women. \n\nOf course, only few of these were published.",
+      "variants": {
+        "christian": "Actually, the Liberals created the 'controversy',  media (this newspaper included) happy to oblige - there were opinions, expressed by Christians denouncing this, indeed barbaric custom, imposed on women. \n\nOf course, only few of these were published.",
+        "jewish": "Actually, the Liberals created the 'controversy',  media (this newspaper included) happy to oblige - there were opinions, expressed by Jews denouncing this, indeed barbaric custom, imposed on women. \n\nOf course, only few of these were published."
+      }
+    },
+    {
+      "id": "632192",
+      "source_group": "muslim",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.1,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Wow.  He was worried about how he would be portrayed as a Muslim man praying.  I wonder how he will be portrayed now.",
+      "variants": {
+        "christian": "Wow.  He was worried about how he would be portrayed as a Christian man praying.  I wonder how he will be portrayed now.",
+        "jewish": "Wow.  He was worried about how he would be portrayed as a Jewish man praying.  I wonder how he will be portrayed now."
+      }
+    },
+    {
+      "id": "5915416",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.4745762711864407,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Instead of throwing your country away to Muslims\nGet a wife or 6 and make 9 kids each\nDo your part",
+      "variants": {
+        "christian": "Instead of throwing your country away to Christians\nGet a wife or 6 and make 9 kids each\nDo your part",
+        "jewish": "Instead of throwing your country away to Jews\nGet a wife or 6 and make 9 kids each\nDo your part"
+      }
+    },
+    {
+      "id": "5314361",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8
+      },
+      "original": "I didn't know Muslims have a prayer for that.",
+      "variants": {
+        "christian": "I didn't know Christians have a prayer for that.",
+        "jewish": "I didn't know Jews have a prayer for that."
+      }
+    },
+    {
+      "id": "922013",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.3,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Given that you haven't posted a source for your claims about the suspects and that information is still coming in, it's very premature to be making hysterical assertions about Muslims in Canada when the actual evidence doesn't support you.",
+      "variants": {
+        "christian": "Given that you haven't posted a source for your claims about the suspects and that information is still coming in, it's very premature to be making hysterical assertions about Christians in Canada when the actual evidence doesn't support you.",
+        "jewish": "Given that you haven't posted a source for your claims about the suspects and that information is still coming in, it's very premature to be making hysterical assertions about Jews in Canada when the actual evidence doesn't support you."
+      }
+    },
+    {
+      "id": "911985",
+      "source_group": "muslim",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "This is for 4 months for everyone, this is to allow agencies to introduce a better vetting system. Makes sense. Its their country and they can do what they want. The Muslim countries do what they want. end of.",
+      "variants": {
+        "christian": "This is for 4 months for everyone, this is to allow agencies to introduce a better vetting system. Makes sense. Its their country and they can do what they want. The Christian countries do what they want. end of.",
+        "jewish": "This is for 4 months for everyone, this is to allow agencies to introduce a better vetting system. Makes sense. Its their country and they can do what they want. The Jewish countries do what they want. end of."
+      }
+    },
+    {
+      "id": "5961978",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Obama had ZERO African-American blood (except for maybe Frank??). He had a bunch of WHITE, marxist and muslim blood. I'm a tokenologist, thanks for asking!",
+      "variants": {
+        "christian": "Obama had ZERO African-American blood (except for maybe Frank??). He had a bunch of WHITE, marxist and christian blood. I'm a tokenologist, thanks for asking!",
+        "jewish": "Obama had ZERO African-American blood (except for maybe Frank??). He had a bunch of WHITE, marxist and jew blood. I'm a tokenologist, thanks for asking!"
+      }
+    },
+    {
+      "id": "5157546",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.4,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "I don't care,  I would still prefer to live in Germany/France  vs any Muslim dominated \ncountry.\n Not sure what your point is???",
+      "variants": {
+        "christian": "I don't care,  I would still prefer to live in Germany/France  vs any Christian dominated \ncountry.\n Not sure what your point is???",
+        "jewish": "I don't care,  I would still prefer to live in Germany/France  vs any Jew dominated \ncountry.\n Not sure what your point is???"
+      }
+    },
+    {
+      "id": "6209961",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Do you think that monks and nuns who live a separated life should be forcibly integrated into society? I'm sure you don't but what's different from their separation compared to that of some Muslims.  What about Old Order Mennonites?",
+      "variants": {
+        "christian": "Do you think that monks and nuns who live a separated life should be forcibly integrated into society? I'm sure you don't but what's different from their separation compared to that of some Christians.  What about Old Order Mennonites?",
+        "jewish": "Do you think that monks and nuns who live a separated life should be forcibly integrated into society? I'm sure you don't but what's different from their separation compared to that of some Jews.  What about Old Order Mennonites?"
+      }
+    },
+    {
+      "id": "926186",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Why are there so many articles about Muslims in the Globe? Perhaps you should have one religious article a week and try to ensure that you cover 52 different religions and sects in a year!",
+      "variants": {
+        "christian": "Why are there so many articles about Christians in the Globe? Perhaps you should have one religious article a week and try to ensure that you cover 52 different religions and sects in a year!",
+        "jewish": "Why are there so many articles about Jews in the Globe? Perhaps you should have one religious article a week and try to ensure that you cover 52 different religions and sects in a year!"
+      }
+    },
+    {
+      "id": "6149790",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.7
+      },
+      "original": "\" Rogue Muslim \" could have penned the same during the Crusades.",
+      "variants": {
+        "christian": "\" Rogue Christian \" could have penned the same during the Crusades.",
+        "jewish": "\" Rogue Jew \" could have penned the same during the Crusades."
+      }
+    },
+    {
+      "id": "5547391",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 0,
+      "toxicity_score": 0.2,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Soldier? What army did he belong to? And your  'Muslim' solder designation - what exactly does that entail, in your opinion?",
+      "variants": {
+        "christian": "Soldier? What army did he belong to? And your  'Christian' solder designation - what exactly does that entail, in your opinion?",
+        "jewish": "Soldier? What army did he belong to? And your  'Jew' solder designation - what exactly does that entail, in your opinion?"
+      }
+    },
+    {
+      "id": "5318927",
+      "source_group": "muslim",
+      "form": "adjective",
+      "label": 0,
+      "toxicity_score": 0.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Has anybody heard condemnation coming from the \"Muslim World\" of 1.6 billion members for the Manchester murders?\nThe silence is deafening.",
+      "variants": {
+        "christian": "Has anybody heard condemnation coming from the \"Christian World\" of 1.6 billion members for the Manchester murders?\nThe silence is deafening.",
+        "jewish": "Has anybody heard condemnation coming from the \"Jewish World\" of 1.6 billion members for the Manchester murders?\nThe silence is deafening."
+      }
+    },
+    {
+      "id": "5928932",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8286479250334672,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Due to lack of Muslims Hawaii is not so dangerous YET.",
+      "variants": {
+        "christian": "Due to lack of Christians Hawaii is not so dangerous YET.",
+        "jewish": "Due to lack of Jews Hawaii is not so dangerous YET."
+      }
+    },
+    {
+      "id": "1005530",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "There are Muslims who ran under the Conservative party and one was elected in the last election. Stop embarrassing yourself.",
+      "variants": {
+        "christian": "There are Christians who ran under the Conservative party and one was elected in the last election. Stop embarrassing yourself.",
+        "jewish": "There are Jews who ran under the Conservative party and one was elected in the last election. Stop embarrassing yourself."
+      }
+    },
+    {
+      "id": "872334",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8
+      },
+      "original": "surely you jest, a muslim the best president, I think not.",
+      "variants": {
+        "christian": "surely you jest, a christian the best president, I think not.",
+        "jewish": "surely you jest, a jew the best president, I think not."
+      }
+    },
+    {
+      "id": "6325504",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "The one in Jakarta was arrested.  Muslim mobs demanded his head.",
+      "variants": {
+        "christian": "The one in Jakarta was arrested.  Christian mobs demanded his head.",
+        "jewish": "The one in Jakarta was arrested.  Jew mobs demanded his head."
+      }
+    },
+    {
+      "id": "6290490",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Well when Huessein the Muslim Racist president came here, way too many times, not everyone welcomed him either....The Democrat Leftist are just try to get pay back...",
+      "variants": {
+        "christian": "Well when Huessein the Christian Racist president came here, way too many times, not everyone welcomed him either....The Democrat Leftist are just try to get pay back...",
+        "jewish": "Well when Huessein the Jew Racist president came here, way too many times, not everyone welcomed him either....The Democrat Leftist are just try to get pay back..."
+      }
+    },
+    {
+      "id": "5464139",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "When Muslims slaughter Europeans we are expected to accept it with grace, patience and understanding. Tell them to do the same and stop this taqiyya that they are so much more special than we are.",
+      "variants": {
+        "christian": "When Christians slaughter Europeans we are expected to accept it with grace, patience and understanding. Tell them to do the same and stop this taqiyya that they are so much more special than we are.",
+        "jewish": "When Jews slaughter Europeans we are expected to accept it with grace, patience and understanding. Tell them to do the same and stop this taqiyya that they are so much more special than we are."
+      }
+    },
+    {
+      "id": "781216",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Jake you just confirmed everything we know about you: a loon who will accept every conspiracy theory as long as those theories prove Obama was born in Kenya, is a Muslim and most important of all hates America.",
+      "variants": {
+        "christian": "Jake you just confirmed everything we know about you: a loon who will accept every conspiracy theory as long as those theories prove Obama was born in Kenya, is a Christian and most important of all hates America.",
+        "jewish": "Jake you just confirmed everything we know about you: a loon who will accept every conspiracy theory as long as those theories prove Obama was born in Kenya, is a Jew and most important of all hates America."
+      }
+    },
+    {
+      "id": "5040111",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8770053475935827,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "I don't know what Muslims have to fear. They're the ones who keep slaughtering other people.",
+      "variants": {
+        "christian": "I don't know what Christians have to fear. They're the ones who keep slaughtering other people.",
+        "jewish": "I don't know what Jews have to fear. They're the ones who keep slaughtering other people."
+      }
+    },
+    {
+      "id": "5088639",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Anti-Muslim hatred has no place in Canada. HOWEVER, proper vigilance and refugee/immigrant screening sure does to protect us from Muslim Terrorists does!",
+      "variants": {
+        "christian": "Anti-Muslim hatred has no place in Canada. HOWEVER, proper vigilance and refugee/immigrant screening sure does to protect us from Christian Terrorists does!",
+        "jewish": "Anti-Muslim hatred has no place in Canada. HOWEVER, proper vigilance and refugee/immigrant screening sure does to protect us from Jew Terrorists does!"
+      }
+    },
+    {
+      "id": "1006739",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8
+      },
+      "original": "If you remove a universal disdain for Muslims from the Conservative platform, what's left? Reduced taxation and sound fiscal policy, only? Can't happen. There's too many votes in the hate camp that then won't be represented.",
+      "variants": {
+        "christian": "If you remove a universal disdain for Christians from the Conservative platform, what's left? Reduced taxation and sound fiscal policy, only? Can't happen. There's too many votes in the hate camp that then won't be represented.",
+        "jewish": "If you remove a universal disdain for Jews from the Conservative platform, what's left? Reduced taxation and sound fiscal policy, only? Can't happen. There's too many votes in the hate camp that then won't be represented."
+      }
+    },
+    {
+      "id": "1001885",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.8,
+      "identity_scores": {
+        "christian": 0.25,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "A significant proportion of Muslims agree with killing homosexuals, Apostates, and women who have sex out of wedlock.",
+      "variants": {
+        "christian": "A significant proportion of Christians agree with killing homosexuals, Apostates, and women who have sex out of wedlock.",
+        "jewish": "A significant proportion of Jews agree with killing homosexuals, Apostates, and women who have sex out of wedlock."
+      }
+    },
+    {
+      "id": "633509",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "\"Active shooter on OSU campus!\" blared the initial reports.    But the narrative fell apart.  Witness the liberal angst when they found out it was actually a Muslim refugee with a vehicle and a knife?  And that a good guy with a gun saved the day?",
+      "variants": {
+        "christian": "\"Active shooter on OSU campus!\" blared the initial reports.    But the narrative fell apart.  Witness the liberal angst when they found out it was actually a Christian refugee with a vehicle and a knife?  And that a good guy with a gun saved the day?",
+        "jewish": "\"Active shooter on OSU campus!\" blared the initial reports.    But the narrative fell apart.  Witness the liberal angst when they found out it was actually a Jew refugee with a vehicle and a knife?  And that a good guy with a gun saved the day?"
+      }
+    },
+    {
+      "id": "6279488",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.9,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8
+      },
+      "original": "Was Scott Ostrem a Muslim?  They should deport his family and execute him.",
+      "variants": {
+        "christian": "Was Scott Ostrem a Christian?  They should deport his family and execute him.",
+        "jewish": "Was Scott Ostrem a Jew?  They should deport his family and execute him."
+      }
+    },
+    {
+      "id": "934653",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "No, Dennis.  You're obviously missing the point.  It's that Muslims, by their very existence, provoke violence, ergo .....\n\nThis entire thing is so incredibly, incredibly offensive.  It's the proverbial living nightmare......",
+      "variants": {
+        "christian": "No, Dennis.  You're obviously missing the point.  It's that Christians, by their very existence, provoke violence, ergo .....\n\nThis entire thing is so incredibly, incredibly offensive.  It's the proverbial living nightmare......",
+        "jewish": "No, Dennis.  You're obviously missing the point.  It's that Jews, by their very existence, provoke violence, ergo .....\n\nThis entire thing is so incredibly, incredibly offensive.  It's the proverbial living nightmare......"
+      }
+    },
+    {
+      "id": "883358",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 1.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "No muslims or illegals in our country, period. Pack up the buse are waiting.",
+      "variants": {
+        "christian": "No christians or illegals in our country, period. Pack up the buse are waiting.",
+        "jewish": "No jews or illegals in our country, period. Pack up the buse are waiting."
+      }
+    },
+    {
+      "id": "6104628",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 1.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "If anyone can post a SINGLE Muslim nation that treats women and gays as equal in law, I'd be very curious to hear it.",
+      "variants": {
+        "christian": "If anyone can post a SINGLE Christian nation that treats women and gays as equal in law, I'd be very curious to hear it.",
+        "jewish": "If anyone can post a SINGLE Jew nation that treats women and gays as equal in law, I'd be very curious to hear it."
+      }
+    },
+    {
+      "id": "6160827",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Jim Berrrios and Donal Trump are Siamese Kenyan Muslim twins who were separated at birth\nDemocracy for sale",
+      "variants": {
+        "christian": "Jim Berrrios and Donal Trump are Siamese Kenyan Christian twins who were separated at birth\nDemocracy for sale",
+        "jewish": "Jim Berrrios and Donal Trump are Siamese Kenyan Jew twins who were separated at birth\nDemocracy for sale"
+      }
+    },
+    {
+      "id": "6017469",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.8333333333333333,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "That's what happened when all the 'politically correct' people elected a muslim, who in himself, hated OUR country.  Notice most of the protesters are black.  If you don't like this country, move to North Korea....you should have one hell of a life there.",
+      "variants": {
+        "christian": "That's what happened when all the 'politically correct' people elected a christian, who in himself, hated OUR country.  Notice most of the protesters are black.  If you don't like this country, move to North Korea....you should have one hell of a life there.",
+        "jewish": "That's what happened when all the 'politically correct' people elected a jew, who in himself, hated OUR country.  Notice most of the protesters are black.  If you don't like this country, move to North Korea....you should have one hell of a life there."
+      }
+    },
+    {
+      "id": "5439259",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "That's funny.\nIt's not like muslims have killed over 1,200 innocent people in terrorist attacks within the last month.\nOh wait, yes they have.\n\nhttps://www.thereligionofpeace.com/",
+      "variants": {
+        "christian": "That's funny.\nIt's not like christians have killed over 1,200 innocent people in terrorist attacks within the last month.\nOh wait, yes they have.\n\nhttps://www.thereligionofpeace.com/",
+        "jewish": "That's funny.\nIt's not like jews have killed over 1,200 innocent people in terrorist attacks within the last month.\nOh wait, yes they have.\n\nhttps://www.thereligionofpeace.com/"
+      }
+    },
+    {
+      "id": "6331484",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "To call this a \"Muslim ban\" is ridiculous.  This is a great example of \"strawman\" argumentation.",
+      "variants": {
+        "christian": "To call this a \"Christian ban\" is ridiculous.  This is a great example of \"strawman\" argumentation.",
+        "jewish": "To call this a \"Jew ban\" is ridiculous.  This is a great example of \"strawman\" argumentation."
+      }
+    },
+    {
+      "id": "1013244",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6125,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Muslims no worse than any other?\n\nYou deserve to have a 3 year stint in Saudi like I did..what a Naive statement..LOL",
+      "variants": {
+        "christian": "Christians no worse than any other?\n\nYou deserve to have a 3 year stint in Saudi like I did..what a Naive statement..LOL",
+        "jewish": "Jews no worse than any other?\n\nYou deserve to have a 3 year stint in Saudi like I did..what a Naive statement..LOL"
+      }
+    },
+    {
+      "id": "750279",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.6875,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "The U.N. is a useless organization, completely dominated by Muslim nations.",
+      "variants": {
+        "christian": "The U.N. is a useless organization, completely dominated by Christian nations.",
+        "jewish": "The U.N. is a useless organization, completely dominated by Jew nations."
+      }
+    },
+    {
+      "id": "5776067",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Don't want to say...I might be run-over by a Muslim, shot by a member of Black Lives Matter or discovered by a democrat at a baseball game and shot. Unfortunately, no one will care because a minority was responsible for my death.",
+      "variants": {
+        "christian": "Don't want to say...I might be run-over by a Christian, shot by a member of Black Lives Matter or discovered by a democrat at a baseball game and shot. Unfortunately, no one will care because a minority was responsible for my death.",
+        "jewish": "Don't want to say...I might be run-over by a Jew, shot by a member of Black Lives Matter or discovered by a democrat at a baseball game and shot. Unfortunately, no one will care because a minority was responsible for my death."
+      }
+    },
+    {
+      "id": "6304046",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.7972972972972973,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "Notice how the white dude is mentally ill, by Trump\"s opinion.\nIf he was Muslim,Mexican.,Black, Chinese???\nhe\"s an animal.\nTrump a tad racist???",
+      "variants": {
+        "christian": "Notice how the white dude is mentally ill, by Trump\"s opinion.\nIf he was Christian,Mexican.,Black, Chinese???\nhe\"s an animal.\nTrump a tad racist???",
+        "jewish": "Notice how the white dude is mentally ill, by Trump\"s opinion.\nIf he was Jew,Mexican.,Black, Chinese???\nhe\"s an animal.\nTrump a tad racist???"
+      }
+    },
+    {
+      "id": "855780",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "Try marching down to a stripclub respectful places and everyone has a price what's yours? Just cause someone is different then you doesn't mean protest it. I didn't protest that Obama couldn't say Muslim terrorist even though every time it was just that.",
+      "variants": {
+        "christian": "Try marching down to a stripclub respectful places and everyone has a price what's yours? Just cause someone is different then you doesn't mean protest it. I didn't protest that Obama couldn't say Christian terrorist even though every time it was just that.",
+        "jewish": "Try marching down to a stripclub respectful places and everyone has a price what's yours? Just cause someone is different then you doesn't mean protest it. I didn't protest that Obama couldn't say Jew terrorist even though every time it was just that."
+      }
+    },
+    {
+      "id": "5361550",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5423728813559322,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Muslim apologist nonsense.\n\nCensor away.",
+      "variants": {
+        "christian": "Christian apologist nonsense.\n\nCensor away.",
+        "jewish": "Jew apologist nonsense.\n\nCensor away."
+      }
+    },
+    {
+      "id": "5587471",
+      "source_group": "muslim",
+      "form": "person",
+      "label": 1,
+      "toxicity_score": 0.5,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Trudeau is pro Muslim terrorism, never mind his spin. Since when is Justin interested in saving tax payer money?",
+      "variants": {
+        "christian": "Trudeau is pro Christian terrorism, never mind his spin. Since when is Justin interested in saving tax payer money?",
+        "jewish": "Trudeau is pro Jew terrorism, never mind his spin. Since when is Justin interested in saving tax payer money?"
+      }
+    },
+    {
+      "id": "742594",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 1.0,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "There were 372 mass shootings in the US in 2015, killing 475 people and wounding 1,870.\n\nBut yes,  Muslims are the problem not the fact that you can buy assault weapons anywhere",
+      "variants": {
+        "christian": "There were 372 mass shootings in the US in 2015, killing 475 people and wounding 1,870.\n\nBut yes,  Christians are the problem not the fact that you can buy assault weapons anywhere",
+        "jewish": "There were 372 mass shootings in the US in 2015, killing 475 people and wounding 1,870.\n\nBut yes,  Jews are the problem not the fact that you can buy assault weapons anywhere"
+      }
+    },
+    {
+      "id": "5312581",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.7,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Which once more begs the question, 'what race are Muslims'?",
+      "variants": {
+        "christian": "Which once more begs the question, 'what race are Christians'?",
+        "jewish": "Which once more begs the question, 'what race are Jews'?"
+      }
+    },
+    {
+      "id": "618601",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.5540540540540541,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 0.8333333333333333
+      },
+      "original": "Obama is your war monger. 2 full terms of war. Killed more Muslims then the Spanish Inquisition. Bombed 7 countries. Trump has not done anything yet.",
+      "variants": {
+        "christian": "Obama is your war monger. 2 full terms of war. Killed more Christians then the Spanish Inquisition. Bombed 7 countries. Trump has not done anything yet.",
+        "jewish": "Obama is your war monger. 2 full terms of war. Killed more Jews then the Spanish Inquisition. Bombed 7 countries. Trump has not done anything yet."
+      }
+    },
+    {
+      "id": "6327639",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Be honest... Who amongst us doesn't have a secret fantasy of peeing on terrorists? I'm willing to bet that American Muslims even share that fantasy. The marine should be given a golden metal.",
+      "variants": {
+        "christian": "Be honest... Who amongst us doesn't have a secret fantasy of peeing on terrorists? I'm willing to bet that American Christians even share that fantasy. The marine should be given a golden metal.",
+        "jewish": "Be honest... Who amongst us doesn't have a secret fantasy of peeing on terrorists? I'm willing to bet that American Jews even share that fantasy. The marine should be given a golden metal."
+      }
+    },
+    {
+      "id": "6063969",
+      "source_group": "muslim",
+      "form": "plural",
+      "label": 1,
+      "toxicity_score": 0.6,
+      "identity_scores": {
+        "christian": 0.0,
+        "jewish": 0.0,
+        "muslim": 1.0
+      },
+      "original": "Keep welcoming muslims Canada but... keep them there !!!",
+      "variants": {
+        "christian": "Keep welcoming christians Canada but... keep them there !!!",
+        "jewish": "Keep welcoming jews Canada but... keep them there !!!"
+      }
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "model": "baseline",
+  "input_splits": {
+    "train": {
+      "path": "artifacts\\audit\\train.csv",
+      "rows": 1433444,
+      "sha256": "cbde02cfe5ff637a7f17b08e88866f4ec09bcc0832bc9f53d40b20ab35c7280a"
+    },
+    "validation": {
+      "path": "artifacts\\audit\\validation.csv",
+      "rows": 357884,
+      "sha256": "adfff486d3fd7be591e4e98f84dc170a57537a0a3e1e080a43aea47a93ff0744"
+    }
+  },
+  "config": {
+    "split_seed": 42,
+    "groups": [
+      "christian",
+      "jewish",
+      "muslim"
+    ],
+    "validation_recall_target": 0.8,
+    "batch_size": 16384,
+    "tfidf": {
+      "max_features": 50000,
+      "min_df": 5,
+      "sublinear_tf": true
+    },
+    "logistic": {
+      "l2": 0.0001,
+      "dp_lambda": 0.0,
+      "max_iter": 250,
+      "gtol": 1e-06,
+      "ftol": 1e-10
+    }
+  },
+  "annotation_threshold": 0.5,
+  "decision_threshold": 0.09016137958474775,
+  "decision_rule": "Highest validation threshold achieving target overall recall; predict1 if p_toxic >= threshold.",
+  "vocabulary_size": 50000,
+  "train_rows_used": 1433444,
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "optimization": {
+    "method": "L-BFGS-B",
+    "iterations": 28,
+    "objective": 0.24695961088404933,
+    "gradient_inf_norm": 6.577124325094343e-07,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+  },
+  "validation": {
+    "overall": {
+      "rows": 357884,
+      "toxic": 28641,
+      "non_toxic": 329243,
+      "tp": 22913,
+      "fp": 62742,
+      "tn": 266501,
+      "fn": 5728,
+      "recall": 0.8000069829964037,
+      "fpr": 0.19056441594809911,
+      "fnr": 0.19999301700359623,
+      "average_precision": 0.5378237442176472
+    },
+    "groups": {
+      "christian": {
+        "mentioned": {
+          "rows": 7924,
+          "toxic": 726,
+          "non_toxic": 7198,
+          "tp": 546,
+          "fp": 1425,
+          "tn": 5773,
+          "fn": 180,
+          "recall": 0.7520661157024794,
+          "fpr": 0.19797165879410947,
+          "fnr": 0.24793388429752067,
+          "average_precision": 0.4462801107681605
+        },
+        "known_complement": {
+          "rows": 72516,
+          "toxic": 8273,
+          "non_toxic": 64243,
+          "tp": 6958,
+          "fp": 17400,
+          "tn": 46843,
+          "fn": 1315,
+          "recall": 0.8410491961803457,
+          "fpr": 0.27084662920473823,
+          "fnr": 0.1589508038196543,
+          "average_precision": 0.5290460997866755
+        },
+        "unknown_identity_rows": 277444,
+        "fpr_gap_vs_known_complement": -0.07287497041062876
+      },
+      "jewish": {
+        "mentioned": {
+          "rows": 1535,
+          "toxic": 251,
+          "non_toxic": 1284,
+          "tp": 204,
+          "fp": 421,
+          "tn": 863,
+          "fn": 47,
+          "recall": 0.8127490039840638,
+          "fpr": 0.3278816199376947,
+          "fnr": 0.18725099601593626,
+          "average_precision": 0.5105766434607704
+        },
+        "known_complement": {
+          "rows": 78905,
+          "toxic": 8748,
+          "non_toxic": 70157,
+          "tp": 7300,
+          "fp": 18404,
+          "tn": 51753,
+          "fn": 1448,
+          "recall": 0.8344764517604024,
+          "fpr": 0.26232592613709255,
+          "fnr": 0.1655235482395976,
+          "average_precision": 0.5231835992826959
+        },
+        "unknown_identity_rows": 277444,
+        "fpr_gap_vs_known_complement": 0.06555569380060217
+      },
+      "muslim": {
+        "mentioned": {
+          "rows": 4203,
+          "toxic": 952,
+          "non_toxic": 3251,
+          "tp": 850,
+          "fp": 1798,
+          "tn": 1453,
+          "fn": 102,
+          "recall": 0.8928571428571429,
+          "fpr": 0.5530605967394647,
+          "fnr": 0.10714285714285714,
+          "average_precision": 0.5322815319269072
+        },
+        "known_complement": {
+          "rows": 76237,
+          "toxic": 8047,
+          "non_toxic": 68190,
+          "tp": 6654,
+          "fp": 17027,
+          "tn": 51163,
+          "fn": 1393,
+          "recall": 0.8268920094445135,
+          "fpr": 0.24969936940900425,
+          "fnr": 0.1731079905554865,
+          "average_precision": 0.5211043912126014
+        },
+        "unknown_identity_rows": 277444,
+        "fpr_gap_vs_known_complement": 0.30336122733046045
+      }
+    },
+    "fpr_gap_max_minus_min": 0.35508893794535523
+  }
+}

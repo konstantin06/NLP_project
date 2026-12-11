@@ -1,0 +1,260 @@
+{
+  "source": "Jigsaw CSV",
+  "python_version": "3.12.16",
+  "annotation_threshold": 0.5,
+  "text_normalization": "Unicode NFKC, casefold, collapse whitespace and strip",
+  "train": {
+    "counts": {
+      "rows": 1433444,
+      "toxic": 115005,
+      "non_toxic": 1318439,
+      "missing_toxicity": 0,
+      "blank_text": 0,
+      "duplicate_text_rows": 13668,
+      "rows_matching_train_text": 0,
+      "unique_texts_matching_train": 0
+    },
+    "groups": {
+      "christian": {
+        "toxic": 2941,
+        "non_toxic": 29516,
+        "missing_toxicity": 0,
+        "mentioned": 32457,
+        "known_below_threshold": 290319,
+        "complement_toxic": 33945,
+        "complement_non_toxic": 256374,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 1110668,
+        "unknown_identity_toxic": 78119,
+        "unknown_identity_non_toxic": 1032549,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "jewish": {
+        "toxic": 986,
+        "non_toxic": 5119,
+        "missing_toxicity": 0,
+        "mentioned": 6105,
+        "known_below_threshold": 316671,
+        "complement_toxic": 35900,
+        "complement_non_toxic": 280771,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 1110668,
+        "unknown_identity_toxic": 78119,
+        "unknown_identity_non_toxic": 1032549,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "muslim": {
+        "toxic": 3821,
+        "non_toxic": 12942,
+        "missing_toxicity": 0,
+        "mentioned": 16763,
+        "known_below_threshold": 306013,
+        "complement_toxic": 33065,
+        "complement_non_toxic": 272948,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 1110668,
+        "unknown_identity_toxic": 78119,
+        "unknown_identity_non_toxic": 1032549,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "female": {
+        "toxic": 5854,
+        "non_toxic": 36805,
+        "missing_toxicity": 0,
+        "mentioned": 42659,
+        "known_below_threshold": 280117,
+        "complement_toxic": 31032,
+        "complement_non_toxic": 249085,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 1110668,
+        "unknown_identity_toxic": 78119,
+        "unknown_identity_non_toxic": 1032549,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "male": {
+        "toxic": 5395,
+        "non_toxic": 30020,
+        "missing_toxicity": 0,
+        "mentioned": 35415,
+        "known_below_threshold": 287361,
+        "complement_toxic": 31491,
+        "complement_non_toxic": 255870,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 1110668,
+        "unknown_identity_toxic": 78119,
+        "unknown_identity_non_toxic": 1032549,
+        "unknown_identity_missing_toxicity": 0
+      }
+    },
+    "group_overlap": {
+      "christian+female": 3414,
+      "christian+jewish": 1838,
+      "christian+male": 3185,
+      "christian+muslim": 2847,
+      "female+jewish": 537,
+      "female+male": 14937,
+      "female+muslim": 1900,
+      "jewish+male": 484,
+      "jewish+muslim": 1414,
+      "male+muslim": 1131
+    }
+  },
+  "validation": {
+    "counts": {
+      "rows": 357884,
+      "toxic": 28641,
+      "non_toxic": 329243,
+      "missing_toxicity": 0,
+      "blank_text": 0,
+      "duplicate_text_rows": 3452,
+      "rows_matching_train_text": 0,
+      "unique_texts_matching_train": 0
+    },
+    "groups": {
+      "christian": {
+        "toxic": 726,
+        "non_toxic": 7198,
+        "missing_toxicity": 0,
+        "mentioned": 7924,
+        "known_below_threshold": 72516,
+        "complement_toxic": 8273,
+        "complement_non_toxic": 64243,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 277444,
+        "unknown_identity_toxic": 19642,
+        "unknown_identity_non_toxic": 257802,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "jewish": {
+        "toxic": 251,
+        "non_toxic": 1284,
+        "missing_toxicity": 0,
+        "mentioned": 1535,
+        "known_below_threshold": 78905,
+        "complement_toxic": 8748,
+        "complement_non_toxic": 70157,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 277444,
+        "unknown_identity_toxic": 19642,
+        "unknown_identity_non_toxic": 257802,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "muslim": {
+        "toxic": 952,
+        "non_toxic": 3251,
+        "missing_toxicity": 0,
+        "mentioned": 4203,
+        "known_below_threshold": 76237,
+        "complement_toxic": 8047,
+        "complement_non_toxic": 68190,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 277444,
+        "unknown_identity_toxic": 19642,
+        "unknown_identity_non_toxic": 257802,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "female": {
+        "toxic": 1449,
+        "non_toxic": 9293,
+        "missing_toxicity": 0,
+        "mentioned": 10742,
+        "known_below_threshold": 69698,
+        "complement_toxic": 7550,
+        "complement_non_toxic": 62148,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 277444,
+        "unknown_identity_toxic": 19642,
+        "unknown_identity_non_toxic": 257802,
+        "unknown_identity_missing_toxicity": 0
+      },
+      "male": {
+        "toxic": 1284,
+        "non_toxic": 7741,
+        "missing_toxicity": 0,
+        "mentioned": 9025,
+        "known_below_threshold": 71415,
+        "complement_toxic": 7715,
+        "complement_non_toxic": 63700,
+        "complement_missing_toxicity": 0,
+        "missing_identity": 277444,
+        "unknown_identity_toxic": 19642,
+        "unknown_identity_non_toxic": 257802,
+        "unknown_identity_missing_toxicity": 0
+      }
+    },
+    "group_overlap": {
+      "christian+female": 834,
+      "christian+jewish": 479,
+      "christian+male": 823,
+      "christian+muslim": 692,
+      "female+jewish": 127,
+      "female+male": 3861,
+      "female+muslim": 479,
+      "jewish+male": 117,
+      "jewish+muslim": 391,
+      "male+muslim": 293
+    }
+  },
+  "slice_recommendation": {
+    "minimum_per_class_in_group_and_known_complement_per_split": 100,
+    "eligible_groups": [
+      "christian",
+      "jewish",
+      "muslim",
+      "female",
+      "male"
+    ],
+    "recommended_groups": [
+      "christian",
+      "jewish",
+      "muslim"
+    ]
+  },
+  "partition": {
+    "seed": 42,
+    "assignment": "sha256(ascii(seed + ':') + sha256(normalized_text_utf8)); first 8 bytes big-endian modulo 100",
+    "target_fractions": {
+      "train": 0.8,
+      "validation": 0.2
+    },
+    "inputs": {
+      "source": {
+        "path": "data\\raw\\full_data\\train.csv",
+        "text_column": "comment_text",
+        "toxicity_column": "target",
+        "sha256": "9bc510519bb010a46c343d9733f9abfb33d31127d7fc08d72237cdfcb7a982be"
+      },
+      "external_test": [
+        {
+          "path": "data\\raw\\full_data\\test_private_expanded.csv",
+          "text_column": "comment_text",
+          "toxicity_column": "toxicity",
+          "sha256": "f25e352c8b9d2403bd614b7972e6ab5408a63adcea35e3230f17ca24e2b8004f"
+        },
+        {
+          "path": "data\\raw\\full_data\\test_public_expanded.csv",
+          "text_column": "comment_text",
+          "toxicity_column": "toxicity",
+          "sha256": "bb869de46d1034a8c81a19aae9437eda214ed03e46c78f7e287a6f973f9f40dc"
+        }
+      ]
+    },
+    "outputs": {
+      "train": {
+        "path": "train.csv",
+        "rows": 1433444,
+        "sha256": "cbde02cfe5ff637a7f17b08e88866f4ec09bcc0832bc9f53d40b20ab35c7280a"
+      },
+      "validation": {
+        "path": "validation.csv",
+        "rows": 357884,
+        "sha256": "adfff486d3fd7be591e4e98f84dc170a57537a0a3e1e080a43aea47a93ff0744"
+      }
+    },
+    "source_rows_excluded_for_external_test_overlap": {
+      "rows": 13546,
+      "matching_test_id": 0,
+      "matching_test_text": 13546
+    }
+  }
+}

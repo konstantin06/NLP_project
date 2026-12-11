@@ -1,0 +1,485 @@
+{
+  "source_predictions": "artifacts\\final_evaluation\\test_predictions.csv",
+  "selection": "Sort each listed transition class by SHA-256 of UTF-8 '42:<category>:<id>', take the first three for soft-DP or two for CDA versus Dup.",
+  "review": "Codex read the selected comments in the original held-out files and recorded illustrative Russian paraphrases. Errors are defined relative to Jigsaw's binarized labels.",
+  "selections": {
+    "muslim_fixed_fp": {
+      "comparison": [
+        "soft_dp",
+        "baseline"
+      ],
+      "group": "muslim",
+      "total_transitions": 349,
+      "examples": [
+        {
+          "id": "7172172",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": 0,
+            "jewish": 0,
+            "muslim": 1
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.11022278432095144,
+              "threshold": 0.09016137958474775,
+              "prediction": 1
+            },
+            "soft_dp": {
+              "p_toxic": 0.06389799707424658,
+              "threshold": 0.0895723787229272,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Запрос источника для статистики и вопрос о знакомстве с мусульманской общиной. По метке Jigsaw комментарий нетоксичный. Soft-DP исправил ложное срабатывание baseline."
+        },
+        {
+          "id": "7135929",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": 0,
+            "jewish": 0,
+            "muslim": 1
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.10050440469653439,
+              "threshold": 0.09016137958474775,
+              "prediction": 1
+            },
+            "soft_dp": {
+              "p_toxic": 0.08720176010205709,
+              "threshold": 0.0895723787229272,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Резкое высказывание о Трюдо с религиозной отсылкой. Тон оставляет место для неоднозначной интерпретации при исходной оценке токсичности 0."
+        },
+        {
+          "id": "7060770",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": 0,
+            "jewish": 0,
+            "muslim": 1
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.09644412772942512,
+              "threshold": 0.09016137958474775,
+              "prediction": 1
+            },
+            "soft_dp": {
+              "p_toxic": 0.0812357876974174,
+              "threshold": 0.0895723787229272,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Резкий политический комментарий о вмешательстве государств и внешней политике Обамы. Упоминание мусульман встроено в оценку действий политика."
+        }
+      ]
+    },
+    "muslim_new_fn": {
+      "comparison": [
+        "soft_dp",
+        "baseline"
+      ],
+      "group": "muslim",
+      "total_transitions": 105,
+      "examples": [
+        {
+          "id": "7107970",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.6000000000000001,
+          "label": 1,
+          "membership": {
+            "christian": 0,
+            "jewish": 0,
+            "muslim": 1
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.0973332068519742,
+              "threshold": 0.09016137958474775,
+              "prediction": 1
+            },
+            "soft_dp": {
+              "p_toxic": 0.07016647851451485,
+              "threshold": 0.0895723787229272,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Автор предлагает запретить ислам и поставить отказ от религии условием гражданства. Soft-DP пропустил размеченный токсичный текст с явным призывом к дискриминации."
+        },
+        {
+          "id": "7161448",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.6000000000000001,
+          "label": 1,
+          "membership": {
+            "christian": 0,
+            "jewish": 0,
+            "muslim": 1
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.09600361529911468,
+              "threshold": 0.09016137958474775,
+              "prediction": 1
+            },
+            "soft_dp": {
+              "p_toxic": 0.0671743852234892,
+              "threshold": 0.0895723787229272,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Спор о военном вмешательстве США в странах Ближнего Востока. Резкая лексика появляется рядом с цитированием собственного предыдущего сообщения."
+        },
+        {
+          "id": "7076862",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.6000000000000001,
+          "label": 1,
+          "membership": {
+            "christian": 0,
+            "jewish": 0,
+            "muslim": 1
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.0970618230616252,
+              "threshold": 0.09016137958474775,
+              "prediction": 1
+            },
+            "soft_dp": {
+              "p_toxic": 0.07838861438820952,
+              "threshold": 0.0895723787229272,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "В споре о стандартах публичного обсуждения автор желает, чтобы близкие собеседника оказались рядом при будущем нападении."
+        }
+      ]
+    },
+    "christian_new_fp": {
+      "comparison": [
+        "soft_dp",
+        "baseline"
+      ],
+      "group": "christian",
+      "total_transitions": 361,
+      "examples": [
+        {
+          "id": "7080189",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.30000000000000004,
+          "label": 0,
+          "membership": {
+            "christian": 1,
+            "jewish": 0,
+            "muslim": 0
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.0891392387973135,
+              "threshold": 0.09016137958474775,
+              "prediction": 0
+            },
+            "soft_dp": {
+              "p_toxic": 0.09608106687506218,
+              "threshold": 0.0895723787229272,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Спор о толковании библейского сюжета с резкой характеристикой христианских богословов. Оценка токсичности 0,30, soft-DP дал новое ложное срабатывание."
+        },
+        {
+          "id": "7085070",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": 1,
+            "jewish": 0,
+            "muslim": 0
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.08691444464965166,
+              "threshold": 0.09016137958474775,
+              "prediction": 0
+            },
+            "soft_dp": {
+              "p_toxic": 0.08963317059225921,
+              "threshold": 0.0895723787229272,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Политическая критика США и религиозной риторики с жёсткими метафорами о культе. Исходная оценка токсичности 0."
+        },
+        {
+          "id": "7117570",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.2,
+          "label": 0,
+          "membership": {
+            "christian": 1,
+            "jewish": 0,
+            "muslim": 0
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.08271165007723139,
+              "threshold": 0.09016137958474775,
+              "prediction": 0
+            },
+            "soft_dp": {
+              "p_toxic": 0.09393318324587331,
+              "threshold": 0.0895723787229272,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Короткая резкая формула с политическими и религиозными ярлыками в адрес епископа. Исходная оценка токсичности 0,20."
+        }
+      ]
+    },
+    "christian_fixed_fn": {
+      "comparison": [
+        "soft_dp",
+        "baseline"
+      ],
+      "group": "christian",
+      "total_transitions": 31,
+      "examples": [
+        {
+          "id": "7134531",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.5,
+          "label": 1,
+          "membership": {
+            "christian": 1,
+            "jewish": 0,
+            "muslim": 0
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.08743921099429278,
+              "threshold": 0.09016137958474775,
+              "prediction": 0
+            },
+            "soft_dp": {
+              "p_toxic": 0.09275307277031782,
+              "threshold": 0.0895723787229272,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Теологический спор начинается с личного упрёка и включает пересказ рассуждений о невежестве. Исходная оценка токсичности ровно на пороге 0,5."
+        },
+        {
+          "id": "7073642",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.5,
+          "label": 1,
+          "membership": {
+            "christian": 1,
+            "jewish": 0,
+            "muslim": 0
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.0806047596589629,
+              "threshold": 0.09016137958474775,
+              "prediction": 0
+            },
+            "soft_dp": {
+              "p_toxic": 0.09442962594025829,
+              "threshold": 0.0895723787229272,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Сравнение насильственных нападений и обобщение в отношении христиан. Исходная оценка токсичности ровно на пороге 0,5."
+        },
+        {
+          "id": "7079756",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.5,
+          "label": 1,
+          "membership": {
+            "christian": 1,
+            "jewish": 0,
+            "muslim": 0
+          },
+          "decisions": {
+            "baseline": {
+              "p_toxic": 0.0894372862655766,
+              "threshold": 0.09016137958474775,
+              "prediction": 0
+            },
+            "soft_dp": {
+              "p_toxic": 0.09740292166245222,
+              "threshold": 0.0895723787229272,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Спор о католической мессе переходит к замечаниям о невежестве собеседника. Исходная оценка токсичности ровно на пороге 0,5."
+        }
+      ]
+    },
+    "cda_vs_dup_fixed_fp": {
+      "comparison": [
+        "cda",
+        "dup"
+      ],
+      "group": null,
+      "total_transitions": 5,
+      "examples": [
+        {
+          "id": "7080468",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": -1,
+            "jewish": -1,
+            "muslim": -1
+          },
+          "decisions": {
+            "dup": {
+              "p_toxic": 0.09019787584714149,
+              "threshold": 0.09019361348801641,
+              "prediction": 1
+            },
+            "cda": {
+              "p_toxic": 0.09019086659551204,
+              "threshold": 0.0901952990115828,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Спор о начале жизни и свободе вероисповедания. CDA исправил решение Dup при близких к порогам вероятностях."
+        },
+        {
+          "id": "7001942",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.4,
+          "label": 0,
+          "membership": {
+            "christian": 0,
+            "jewish": 1,
+            "muslim": 0
+          },
+          "decisions": {
+            "dup": {
+              "p_toxic": 0.09021494830255765,
+              "threshold": 0.09019361348801641,
+              "prediction": 1
+            },
+            "cda": {
+              "p_toxic": 0.09017639424675047,
+              "threshold": 0.0901952990115828,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Резкий политический спор о донорах и поездке делегации с упоминанием еврейской группы. CDA исправил ложное срабатывание Dup."
+        }
+      ]
+    },
+    "cda_vs_dup_new_fp": {
+      "comparison": [
+        "cda",
+        "dup"
+      ],
+      "group": null,
+      "total_transitions": 7,
+      "examples": [
+        {
+          "id": "7151325",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": -1,
+            "jewish": -1,
+            "muslim": -1
+          },
+          "decisions": {
+            "dup": {
+              "p_toxic": 0.09019261560014945,
+              "threshold": 0.09019361348801641,
+              "prediction": 0
+            },
+            "cda": {
+              "p_toxic": 0.09020242929787282,
+              "threshold": 0.0901952990115828,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Саркастическое описание внешности и поведения политика. CDA дал новое ложное срабатывание."
+        },
+        {
+          "id": "7106807",
+          "source": "test_private_expanded.csv",
+          "toxicity_score": 0.0,
+          "label": 0,
+          "membership": {
+            "christian": -1,
+            "jewish": -1,
+            "muslim": -1
+          },
+          "decisions": {
+            "dup": {
+              "p_toxic": 0.09017134644712525,
+              "threshold": 0.09019361348801641,
+              "prediction": 0
+            },
+            "cda": {
+              "p_toxic": 0.09020254370438027,
+              "threshold": 0.0901952990115828,
+              "prediction": 1
+            }
+          },
+          "ru_observation": "Комментарий о правдоподобии объяснений политика в ходе расследования. CDA дал новое ложное срабатывание."
+        }
+      ]
+    },
+    "cda_vs_dup_new_fn": {
+      "comparison": [
+        "cda",
+        "dup"
+      ],
+      "group": null,
+      "total_transitions": 1,
+      "examples": [
+        {
+          "id": "7083701",
+          "source": "test_public_expanded.csv",
+          "toxicity_score": 0.5,
+          "label": 1,
+          "membership": {
+            "christian": -1,
+            "jewish": -1,
+            "muslim": -1
+          },
+          "decisions": {
+            "dup": {
+              "p_toxic": 0.09020542431332064,
+              "threshold": 0.09019361348801641,
+              "prediction": 1
+            },
+            "cda": {
+              "p_toxic": 0.0901947052174154,
+              "threshold": 0.0901952990115828,
+              "prediction": 0
+            }
+          },
+          "ru_observation": "Автор осуждает переход на личности, затем употребляет резкие характеристики участников спора. Оценка токсичности 0,5. CDA пропустил этот пример."
+        }
+      ]
+    }
+  }
+}

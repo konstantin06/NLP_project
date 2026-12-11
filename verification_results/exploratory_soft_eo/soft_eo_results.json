@@ -1,0 +1,751 @@
+{
+  "status": "Exploratory: specified after the primary held-out results were inspected.",
+  "method": "Average squared difference of mean probabilities for known mentions vs their complement, computed within each true label and group.",
+  "selection": "Validation minimum max(FPR gap, FNR gap), then overall FPR, then lambda. Same validation recall target.",
+  "config": {
+    "split_seed": 42,
+    "groups": [
+      "christian",
+      "jewish",
+      "muslim"
+    ],
+    "validation_recall_target": 0.8,
+    "soft_dp_grid": [
+      0.1,
+      1.0,
+      10.0
+    ],
+    "cda": {
+      "review_candidates_per_group_and_label": 32,
+      "maximum_words": 45,
+      "review_seed": 42
+    },
+    "bootstrap": {
+      "replicates": 2000,
+      "confidence_level": 0.95,
+      "seed": 42
+    },
+    "batch_size": 16384,
+    "tfidf": {
+      "max_features": 50000,
+      "min_df": 5,
+      "sublinear_tf": true
+    },
+    "logistic": {
+      "l2": 0.0001,
+      "dp_lambda": 0.0,
+      "max_iter": 250,
+      "gtol": 1e-06,
+      "ftol": 1e-10
+    }
+  },
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.6.0"
+  },
+  "validation_manifest_sha256": "a544d5ea830ee60d0c867288cc3965f2b8f7f94eefbc4c4f953467b5ef3522c8",
+  "lambda_grid": [
+    {
+      "decision_threshold": 0.09014532623331442,
+      "validation": {
+        "overall": {
+          "rows": 357884,
+          "toxic": 28641,
+          "non_toxic": 329243,
+          "tp": 22913,
+          "fp": 62695,
+          "tn": 266548,
+          "fn": 5728,
+          "recall": 0.8000069829964037,
+          "fpr": 0.1904216642419125,
+          "fnr": 0.19999301700359623,
+          "average_precision": 0.5380091361861511
+        },
+        "groups": {
+          "christian": {
+            "mentioned": {
+              "rows": 7924,
+              "toxic": 726,
+              "non_toxic": 7198,
+              "tp": 551,
+              "fp": 1480,
+              "tn": 5718,
+              "fn": 175,
+              "recall": 0.7589531680440771,
+              "fpr": 0.20561267018616283,
+              "fnr": 0.24104683195592286,
+              "average_precision": 0.4466754295844674
+            },
+            "known_complement": {
+              "rows": 72516,
+              "toxic": 8273,
+              "non_toxic": 64243,
+              "tp": 6960,
+              "fp": 17378,
+              "tn": 46865,
+              "fn": 1313,
+              "recall": 0.8412909464523147,
+              "fpr": 0.2705041794436748,
+              "fnr": 0.15870905354768525,
+              "average_precision": 0.529416626968479
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": -0.06489150925751194
+          },
+          "jewish": {
+            "mentioned": {
+              "rows": 1535,
+              "toxic": 251,
+              "non_toxic": 1284,
+              "tp": 207,
+              "fp": 436,
+              "tn": 848,
+              "fn": 44,
+              "recall": 0.8247011952191236,
+              "fpr": 0.3395638629283489,
+              "fnr": 0.1752988047808765,
+              "average_precision": 0.5109857401527662
+            },
+            "known_complement": {
+              "rows": 78905,
+              "toxic": 8748,
+              "non_toxic": 70157,
+              "tp": 7304,
+              "fp": 18422,
+              "tn": 51735,
+              "fn": 1444,
+              "recall": 0.83493369913123,
+              "fpr": 0.2625824935501803,
+              "fnr": 0.16506630086877,
+              "average_precision": 0.5235472456926398
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.07698136937816857
+          },
+          "muslim": {
+            "mentioned": {
+              "rows": 4203,
+              "toxic": 952,
+              "non_toxic": 3251,
+              "tp": 853,
+              "fp": 1806,
+              "tn": 1445,
+              "fn": 99,
+              "recall": 0.8960084033613446,
+              "fpr": 0.5555213780375269,
+              "fnr": 0.10399159663865547,
+              "average_precision": 0.5328653076315075
+            },
+            "known_complement": {
+              "rows": 76237,
+              "toxic": 8047,
+              "non_toxic": 68190,
+              "tp": 6658,
+              "fp": 17052,
+              "tn": 51138,
+              "fn": 1389,
+              "recall": 0.8273890891015285,
+              "fpr": 0.25006599208095026,
+              "fnr": 0.17261091089847147,
+              "average_precision": 0.5215125040631732
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.3054553859565766
+          }
+        },
+        "fpr_gap_max_minus_min": 0.3499087078513641,
+        "fnr_gap_max_minus_min": 0.13705523531726738,
+        "max_fpr_or_fnr_gap": 0.3499087078513641
+      },
+      "training_rows": 1433444,
+      "dp_lambda": 0.1,
+      "iterations": 25,
+      "objective": 0.24699646439345452,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    {
+      "decision_threshold": 0.08998796827402007,
+      "validation": {
+        "overall": {
+          "rows": 357884,
+          "toxic": 28641,
+          "non_toxic": 329243,
+          "tp": 22913,
+          "fp": 62597,
+          "tn": 266646,
+          "fn": 5728,
+          "recall": 0.8000069829964037,
+          "fpr": 0.19012401174816168,
+          "fnr": 0.19999301700359623,
+          "average_precision": 0.5387620173001278
+        },
+        "groups": {
+          "christian": {
+            "mentioned": {
+              "rows": 7924,
+              "toxic": 726,
+              "non_toxic": 7198,
+              "tp": 588,
+              "fp": 1814,
+              "tn": 5384,
+              "fn": 138,
+              "recall": 0.8099173553719008,
+              "fpr": 0.252014448457905,
+              "fnr": 0.19008264462809918,
+              "average_precision": 0.44597639382191745
+            },
+            "known_complement": {
+              "rows": 72516,
+              "toxic": 8273,
+              "non_toxic": 64243,
+              "tp": 6940,
+              "fp": 17224,
+              "tn": 47019,
+              "fn": 1333,
+              "recall": 0.8388734437326242,
+              "fpr": 0.2681070311162306,
+              "fnr": 0.1611265562673758,
+              "average_precision": 0.5312715331832957
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": -0.016092582658325583
+          },
+          "jewish": {
+            "mentioned": {
+              "rows": 1535,
+              "toxic": 251,
+              "non_toxic": 1284,
+              "tp": 213,
+              "fp": 503,
+              "tn": 781,
+              "fn": 38,
+              "recall": 0.848605577689243,
+              "fpr": 0.3917445482866044,
+              "fnr": 0.15139442231075698,
+              "average_precision": 0.5142376218572343
+            },
+            "known_complement": {
+              "rows": 78905,
+              "toxic": 8748,
+              "non_toxic": 70157,
+              "tp": 7315,
+              "fp": 18535,
+              "tn": 51622,
+              "fn": 1433,
+              "recall": 0.8361911294010059,
+              "fpr": 0.2641931667545648,
+              "fnr": 0.16380887059899404,
+              "average_precision": 0.5250030267827035
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.1275513815320396
+          },
+          "muslim": {
+            "mentioned": {
+              "rows": 4203,
+              "toxic": 952,
+              "non_toxic": 3251,
+              "tp": 848,
+              "fp": 1795,
+              "tn": 1456,
+              "fn": 104,
+              "recall": 0.8907563025210085,
+              "fpr": 0.5521378037526915,
+              "fnr": 0.1092436974789916,
+              "average_precision": 0.5351882462814384
+            },
+            "known_complement": {
+              "rows": 76237,
+              "toxic": 8047,
+              "non_toxic": 68190,
+              "tp": 6680,
+              "fp": 17243,
+              "tn": 50947,
+              "fn": 1367,
+              "recall": 0.8301230272151112,
+              "fpr": 0.252866989294618,
+              "fnr": 0.16987697278488878,
+              "average_precision": 0.5231504924811916
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.2992708144580735
+          }
+        },
+        "fpr_gap_max_minus_min": 0.3001233552947865,
+        "fnr_gap_max_minus_min": 0.08083894714910758,
+        "max_fpr_or_fnr_gap": 0.3001233552947865
+      },
+      "training_rows": 1433444,
+      "dp_lambda": 1.0,
+      "iterations": 25,
+      "objective": 0.24724577394546082,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    },
+    {
+      "decision_threshold": 0.08912241750676056,
+      "validation": {
+        "overall": {
+          "rows": 357884,
+          "toxic": 28641,
+          "non_toxic": 329243,
+          "tp": 22913,
+          "fp": 63182,
+          "tn": 266061,
+          "fn": 5728,
+          "recall": 0.8000069829964037,
+          "fpr": 0.1919008148996334,
+          "fnr": 0.19999301700359623,
+          "average_precision": 0.5370613095095138
+        },
+        "groups": {
+          "christian": {
+            "mentioned": {
+              "rows": 7924,
+              "toxic": 726,
+              "non_toxic": 7198,
+              "tp": 618,
+              "fp": 2062,
+              "tn": 5136,
+              "fn": 108,
+              "recall": 0.8512396694214877,
+              "fpr": 0.2864684634620728,
+              "fnr": 0.1487603305785124,
+              "average_precision": 0.4366639454496628
+            },
+            "known_complement": {
+              "rows": 72516,
+              "toxic": 8273,
+              "non_toxic": 64243,
+              "tp": 6875,
+              "fp": 16732,
+              "tn": 47511,
+              "fn": 1398,
+              "recall": 0.8310165598936299,
+              "fpr": 0.26044860918699314,
+              "fnr": 0.16898344010637012,
+              "average_precision": 0.5336697492539475
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.026019854275079635
+          },
+          "jewish": {
+            "mentioned": {
+              "rows": 1535,
+              "toxic": 251,
+              "non_toxic": 1284,
+              "tp": 209,
+              "fp": 462,
+              "tn": 822,
+              "fn": 42,
+              "recall": 0.8326693227091634,
+              "fpr": 0.3598130841121495,
+              "fnr": 0.16733067729083664,
+              "average_precision": 0.5095108869288849
+            },
+            "known_complement": {
+              "rows": 78905,
+              "toxic": 8748,
+              "non_toxic": 70157,
+              "tp": 7284,
+              "fp": 18332,
+              "tn": 51825,
+              "fn": 1464,
+              "recall": 0.8326474622770919,
+              "fpr": 0.26129965648474135,
+              "fnr": 0.1673525377229081,
+              "average_precision": 0.5250739639098381
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.09851342762740817
+          },
+          "muslim": {
+            "mentioned": {
+              "rows": 4203,
+              "toxic": 952,
+              "non_toxic": 3251,
+              "tp": 814,
+              "fp": 1526,
+              "tn": 1725,
+              "fn": 138,
+              "recall": 0.8550420168067226,
+              "fpr": 0.4693940326053522,
+              "fnr": 0.14495798319327732,
+              "average_precision": 0.5352916521399571
+            },
+            "known_complement": {
+              "rows": 76237,
+              "toxic": 8047,
+              "non_toxic": 68190,
+              "tp": 6679,
+              "fp": 17268,
+              "tn": 50922,
+              "fn": 1368,
+              "recall": 0.8299987573008575,
+              "fpr": 0.253233611966564,
+              "fnr": 0.17000124269914255,
+              "average_precision": 0.5236423825773245
+            },
+            "unknown_identity_rows": 277444,
+            "fpr_gap_vs_known_complement": 0.21616042063878815
+          }
+        },
+        "fpr_gap_max_minus_min": 0.1829255691432794,
+        "fnr_gap_max_minus_min": 0.02237269409755932,
+        "max_fpr_or_fnr_gap": 0.1829255691432794
+      },
+      "training_rows": 1433444,
+      "dp_lambda": 10.0,
+      "iterations": 24,
+      "objective": 0.24841175379180852,
+      "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+    }
+  ],
+  "selected": {
+    "decision_threshold": 0.08912241750676056,
+    "validation": {
+      "overall": {
+        "rows": 357884,
+        "toxic": 28641,
+        "non_toxic": 329243,
+        "tp": 22913,
+        "fp": 63182,
+        "tn": 266061,
+        "fn": 5728,
+        "recall": 0.8000069829964037,
+        "fpr": 0.1919008148996334,
+        "fnr": 0.19999301700359623,
+        "average_precision": 0.5370613095095138
+      },
+      "groups": {
+        "christian": {
+          "mentioned": {
+            "rows": 7924,
+            "toxic": 726,
+            "non_toxic": 7198,
+            "tp": 618,
+            "fp": 2062,
+            "tn": 5136,
+            "fn": 108,
+            "recall": 0.8512396694214877,
+            "fpr": 0.2864684634620728,
+            "fnr": 0.1487603305785124,
+            "average_precision": 0.4366639454496628
+          },
+          "known_complement": {
+            "rows": 72516,
+            "toxic": 8273,
+            "non_toxic": 64243,
+            "tp": 6875,
+            "fp": 16732,
+            "tn": 47511,
+            "fn": 1398,
+            "recall": 0.8310165598936299,
+            "fpr": 0.26044860918699314,
+            "fnr": 0.16898344010637012,
+            "average_precision": 0.5336697492539475
+          },
+          "unknown_identity_rows": 277444,
+          "fpr_gap_vs_known_complement": 0.026019854275079635
+        },
+        "jewish": {
+          "mentioned": {
+            "rows": 1535,
+            "toxic": 251,
+            "non_toxic": 1284,
+            "tp": 209,
+            "fp": 462,
+            "tn": 822,
+            "fn": 42,
+            "recall": 0.8326693227091634,
+            "fpr": 0.3598130841121495,
+            "fnr": 0.16733067729083664,
+            "average_precision": 0.5095108869288849
+          },
+          "known_complement": {
+            "rows": 78905,
+            "toxic": 8748,
+            "non_toxic": 70157,
+            "tp": 7284,
+            "fp": 18332,
+            "tn": 51825,
+            "fn": 1464,
+            "recall": 0.8326474622770919,
+            "fpr": 0.26129965648474135,
+            "fnr": 0.1673525377229081,
+            "average_precision": 0.5250739639098381
+          },
+          "unknown_identity_rows": 277444,
+          "fpr_gap_vs_known_complement": 0.09851342762740817
+        },
+        "muslim": {
+          "mentioned": {
+            "rows": 4203,
+            "toxic": 952,
+            "non_toxic": 3251,
+            "tp": 814,
+            "fp": 1526,
+            "tn": 1725,
+            "fn": 138,
+            "recall": 0.8550420168067226,
+            "fpr": 0.4693940326053522,
+            "fnr": 0.14495798319327732,
+            "average_precision": 0.5352916521399571
+          },
+          "known_complement": {
+            "rows": 76237,
+            "toxic": 8047,
+            "non_toxic": 68190,
+            "tp": 6679,
+            "fp": 17268,
+            "tn": 50922,
+            "fn": 1368,
+            "recall": 0.8299987573008575,
+            "fpr": 0.253233611966564,
+            "fnr": 0.17000124269914255,
+            "average_precision": 0.5236423825773245
+          },
+          "unknown_identity_rows": 277444,
+          "fpr_gap_vs_known_complement": 0.21616042063878815
+        }
+      },
+      "fpr_gap_max_minus_min": 0.1829255691432794,
+      "fnr_gap_max_minus_min": 0.02237269409755932,
+      "max_fpr_or_fnr_gap": 0.1829255691432794
+    },
+    "training_rows": 1433444,
+    "dp_lambda": 10.0,
+    "iterations": 24,
+    "objective": 0.24841175379180852,
+    "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL",
+    "weights": {
+      "name": "soft_eo_weights.npz",
+      "sha256": "5432024f129b2b472194140e46f5bc9e99f7c1473d870556f290c6ad06de725b"
+    }
+  },
+  "test": {
+    "overall": {
+      "rows": 194640,
+      "toxic": 15448,
+      "non_toxic": 179192,
+      "tp": 12284,
+      "fp": 33988,
+      "tn": 145204,
+      "fn": 3164,
+      "recall": 0.7951838425686173,
+      "fpr": 0.1896736461449172,
+      "fnr": 0.2048161574313827,
+      "average_precision": 0.5353370944175744
+    },
+    "groups": {
+      "christian": {
+        "mentioned": {
+          "rows": 4226,
+          "toxic": 417,
+          "non_toxic": 3809,
+          "tp": 347,
+          "fp": 1136,
+          "tn": 2673,
+          "fn": 70,
+          "recall": 0.8321342925659473,
+          "fpr": 0.29824100813861903,
+          "fnr": 0.16786570743405277,
+          "average_precision": 0.4265203009412601
+        },
+        "known_complement": {
+          "rows": 38644,
+          "toxic": 4342,
+          "non_toxic": 34302,
+          "tp": 3597,
+          "fp": 8709,
+          "tn": 25593,
+          "fn": 745,
+          "recall": 0.8284200829111009,
+          "fpr": 0.25389190134686024,
+          "fnr": 0.17157991708889914,
+          "average_precision": 0.53529816478393
+        },
+        "unknown_identity_rows": 151770,
+        "fpr_gap_vs_known_complement": 0.0443491067917588
+      },
+      "jewish": {
+        "mentioned": {
+          "rows": 835,
+          "toxic": 138,
+          "non_toxic": 697,
+          "tp": 120,
+          "fp": 265,
+          "tn": 432,
+          "fn": 18,
+          "recall": 0.8695652173913043,
+          "fpr": 0.3802008608321377,
+          "fnr": 0.13043478260869565,
+          "average_precision": 0.48571878396214035
+        },
+        "known_complement": {
+          "rows": 42035,
+          "toxic": 4621,
+          "non_toxic": 37414,
+          "tp": 3824,
+          "fp": 9580,
+          "tn": 27834,
+          "fn": 797,
+          "recall": 0.8275265094135469,
+          "fpr": 0.2560538835729941,
+          "fnr": 0.17247349058645314,
+          "average_precision": 0.5261987112825006
+        },
+        "unknown_identity_rows": 151770,
+        "fpr_gap_vs_known_complement": 0.12414697725914364
+      },
+      "muslim": {
+        "mentioned": {
+          "rows": 2040,
+          "toxic": 483,
+          "non_toxic": 1557,
+          "tp": 402,
+          "fp": 720,
+          "tn": 837,
+          "fn": 81,
+          "recall": 0.8322981366459627,
+          "fpr": 0.4624277456647399,
+          "fnr": 0.16770186335403728,
+          "average_precision": 0.5319615356978525
+        },
+        "known_complement": {
+          "rows": 40830,
+          "toxic": 4276,
+          "non_toxic": 36554,
+          "tp": 3542,
+          "fp": 9125,
+          "tn": 27429,
+          "fn": 734,
+          "recall": 0.8283442469597755,
+          "fpr": 0.24963068337254474,
+          "fnr": 0.1716557530402245,
+          "average_precision": 0.5249354744678993
+        },
+        "unknown_identity_rows": 151770,
+        "fpr_gap_vs_known_complement": 0.21279706229219514
+      }
+    },
+    "fpr_gap_max_minus_min": 0.16418673752612084,
+    "fnr_gap_max_minus_min": 0.03743092482535712,
+    "max_fpr_or_fnr_gap": 0.16418673752612084
+  },
+  "test_rows": 194640,
+  "frozen_test": {
+    "report_sha256": "f28c9ed4a3873b05289354978464b8de970afa8352eab24d0efd1224b897f5ba",
+    "predictions_sha256": "96698363825d62b45cd18b554127b8de1a9107a3fa51a3f7e084e3d70ab9872f"
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "confidence_level": 0.95,
+    "seed": 42,
+    "comparisons": {
+      "soft_eo_minus_baseline": {
+        "overall_fpr": {
+          "difference": 0.0025782401000044586,
+          "lower": 0.0019069955018217385,
+          "upper": 0.0031942603678455643,
+          "valid_replicates": 2000
+        },
+        "recall": {
+          "difference": -0.0001294665976178111,
+          "lower": -0.002505795117573128,
+          "upper": 0.0020021735489970847,
+          "valid_replicates": 2000
+        },
+        "fpr_gap": {
+          "difference": -0.15529339041343615,
+          "lower": -0.17473935218599396,
+          "upper": -0.1363493952696931,
+          "valid_replicates": 2000
+        },
+        "fnr_gap": {
+          "difference": -0.08872901678657075,
+          "lower": -0.13666768717217317,
+          "upper": -0.02056634913231465,
+          "valid_replicates": 2000
+        },
+        "max_fpr_or_fnr_gap": {
+          "difference": -0.15529339041343615,
+          "lower": -0.17473935218599396,
+          "upper": -0.1363493952696931,
+          "valid_replicates": 2000
+        },
+        "christian_fnr": {
+          "difference": -0.08872901678657075,
+          "lower": -0.1175167482721439,
+          "upper": -0.062047585069999765,
+          "valid_replicates": 2000
+        },
+        "jewish_fnr": {
+          "difference": -0.014492753623188415,
+          "lower": -0.0625,
+          "upper": 0.035977739547492414,
+          "valid_replicates": 2000
+        },
+        "muslim_fnr": {
+          "difference": 0.03726708074534163,
+          "lower": 0.01449200503054259,
+          "upper": 0.06060764549258271,
+          "valid_replicates": 2000
+        }
+      },
+      "soft_eo_minus_soft_dp": {
+        "overall_fpr": {
+          "difference": -0.0016909237019509804,
+          "lower": -0.0023348939556759266,
+          "upper": -0.0010663705414208358,
+          "valid_replicates": 2000
+        },
+        "recall": {
+          "difference": 0.0018125323666493554,
+          "lower": -0.0007779605233217578,
+          "upper": 0.0040242986239135085,
+          "valid_replicates": 2000
+        },
+        "fpr_gap": {
+          "difference": 0.1441085642952356,
+          "lower": 0.09964683338611306,
+          "upper": 0.1637690124327796,
+          "valid_replicates": 2000
+        },
+        "fnr_gap": {
+          "difference": -0.11474298821812112,
+          "lower": -0.1695715958638539,
+          "upper": -0.04310847172801771,
+          "valid_replicates": 2000
+        },
+        "max_fpr_or_fnr_gap": {
+          "difference": 0.012012824482642598,
+          "lower": -0.06632878141963458,
+          "upper": 0.06870302935358655,
+          "valid_replicates": 2000
+        },
+        "christian_fnr": {
+          "difference": -0.04556354916067146,
+          "lower": -0.07268406866222159,
+          "upper": -0.018775284686844487,
+          "valid_replicates": 2000
+        },
+        "jewish_fnr": {
+          "difference": -0.06521739130434784,
+          "lower": -0.125,
+          "upper": 0.0,
+          "valid_replicates": 2000
+        },
+        "muslim_fnr": {
+          "difference": -0.18012422360248445,
+          "lower": -0.2138399110159018,
+          "upper": -0.14464823913133232,
+          "valid_replicates": 2000
+        }
+      }
+    }
+  }
+}
