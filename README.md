@@ -39,4 +39,4 @@ We also tested an exploratory soft equalized odds model (soft-EO). Its false pos
 
 ## AI use
 
-We used AI to help debug the code and check that the pipeline worked. We also asked it to recalculate key metrics and check whether our interpretation matched the results. AI helped review the CDA substitutions and edit the report and slides.
+We used AI to help debug the code and check that the pipeline worked. We also asked it to recalculate key metrics and check whether our interpretation matched the results.
