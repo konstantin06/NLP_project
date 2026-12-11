@@ -1,0 +1,29 @@
+{
+  "split_seed": 42,
+  "groups": ["christian", "jewish", "muslim"],
+  "validation_recall_target": 0.8,
+  "soft_dp_grid": [0.1, 1.0, 10.0],
+  "cda": {
+    "review_candidates_per_group_and_label": 32,
+    "maximum_words": 45,
+    "review_seed": 42
+  },
+  "bootstrap": {
+    "replicates": 2000,
+    "confidence_level": 0.95,
+    "seed": 42
+  },
+  "batch_size": 16384,
+  "tfidf": {
+    "max_features": 50000,
+    "min_df": 5,
+    "sublinear_tf": true
+  },
+  "logistic": {
+    "l2": 0.0001,
+    "dp_lambda": 0.0,
+    "max_iter": 250,
+    "gtol": 0.000001,
+    "ftol": 0.0000000001
+  }
+}

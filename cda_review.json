@@ -1,0 +1,865 @@
+{
+  "5023389": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "6205210": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5252886": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6236452": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5468087": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "6147372": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6101967": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5313271": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6331136": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5467107": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5934053": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "6127301": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5600681": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5045072": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6031786": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5353382": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5659632": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5451747": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5918363": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5686226": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5126564": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "922775": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "6071909": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5731426": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "444321": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "565952": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5136056": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "805666": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6143912": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6206853": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5657379": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5622696": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "358471": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "751983": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "716499": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "877039": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5413896": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5538735": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5965343": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1021475": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6194856": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "439419": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "450733": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5483411": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5535180": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "625275": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5993309": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "719342": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5843541": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "6164512": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "394203": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5032238": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "443551": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6173472": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5024860": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1020919": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "790470": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "4981566": {
+    "targets": [
+      "jewish",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5739651": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5505880": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "923766": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5873483": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6326608": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5379066": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5828237": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5295376": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "489110": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6063915": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "748711": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5821084": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5026294": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "4997772": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "630706": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5273924": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6153792": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "548534": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "655470": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "655364": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "754940": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "1046197": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5881377": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5163642": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5176706": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6226381": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5159365": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5983572": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5099993": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "520224": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5608894": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "976405": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1010650": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5137731": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "2878317": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6183979": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1043766": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "548947": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5044768": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "6059104": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5959418": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "980779": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5573002": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5611192": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6196546": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "4982922": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "305896": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "623029": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "816959": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "750877": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5620963": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6011932": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "660690": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5849102": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5828317": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6041554": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "1006099": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5207818": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "878652": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "657043": {
+    "targets": [
+      "christian",
+      "muslim"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5361350": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5605206": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "944639": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5803411": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5534623": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5978994": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5163959": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5707774": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "357621": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5239243": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5488982": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5361099": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5033881": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "409895": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5021844": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5137553": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "491395": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6026018": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5839555": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6261277": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "979396": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "737741": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5927685": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5512535": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "673074": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "914076": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5822473": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "4965968": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6178182": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "931278": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "632192": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5915416": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "5314361": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "922013": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "911985": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5961978": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5157546": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6209961": {
+    "targets": [],
+    "reason": "rejected_label_preservation_uncertain_in_context"
+  },
+  "926186": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6149790": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5547391": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5318927": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5928932": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "1005530": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "872334": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6325504": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6290490": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5464139": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "781216": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5040111": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "5088639": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1006739": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1001885": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "633509": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6279488": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "934653": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "883358": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6104628": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6160827": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6017469": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5439259": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6331484": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "1013244": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "750279": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5776067": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "6304046": {
+    "targets": [
+      "christian"
+    ],
+    "reason": "accepted_context_checked"
+  },
+  "855780": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5361550": {
+    "targets": [],
+    "reason": "rejected_unsupported_lexical_form_or_ungrammatical_substitution"
+  },
+  "5587471": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "742594": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "5312581": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "618601": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6327639": {
+    "targets": [],
+    "reason": "rejected_group_specific_claim_quote_trope_or_reference"
+  },
+  "6063969": {
+    "targets": [
+      "christian",
+      "jewish"
+    ],
+    "reason": "accepted_context_checked"
+  }
+}
